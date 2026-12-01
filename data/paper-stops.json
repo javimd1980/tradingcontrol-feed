@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-11-30T16:53:17.404Z",
-  "asOfDate": "2026-11-30",
+  "updatedAt": "2026-12-01T17:44:46.700Z",
+  "asOfDate": "2026-12-01",
   "connection": {
     "broker": "Alpaca Paper",
     "mode": "Solo lectura",
     "status": "connected"
   },
   "account": {
-    "equity": 100927.35,
-    "lastEquity": 102471.67829498,
+    "equity": 100167.26,
+    "lastEquity": 101274.37164288,
     "cash": 10280.79,
-    "buyingPower": 111208.14,
+    "buyingPower": 110448.05,
     "initialEquity": 100000
   },
   "positions": [
@@ -18,41 +18,41 @@
       "symbol": "AAPL",
       "qty": 65.521258,
       "avgEntryPrice": 349.38,
-      "currentPrice": 352.365,
-      "marketValue": 23087.398075,
-      "unrealizedPl": 195.580955,
-      "unrealizedPlPct": 0.8540000000000001,
-      "stopPrice": 333.52210721206836
+      "currentPrice": 350.84,
+      "marketValue": 22987.478157,
+      "unrealizedPl": 95.661037,
+      "unrealizedPlPct": 0.418,
+      "stopPrice": 334.07598396578254
     },
     {
       "symbol": "COST",
       "qty": 20.373791,
       "avgEntryPrice": 1092.02055,
-      "currentPrice": 1081.6,
-      "marketValue": 22036.292346,
-      "unrealizedPl": -212.306107,
-      "unrealizedPlPct": -0.954,
-      "stopPrice": 1055.040139344777
+      "currentPrice": 1072.83,
+      "marketValue": 21857.614199,
+      "unrealizedPl": -390.984254,
+      "unrealizedPlPct": -1.757,
+      "stopPrice": 1056.3541882715156
     },
     {
       "symbol": "PG",
       "qty": 132.69639,
       "avgEntryPrice": 168.2,
-      "currentPrice": 172.335,
-      "marketValue": 22868.232371,
-      "unrealizedPl": 548.699573,
-      "unrealizedPlPct": 2.458,
-      "stopPrice": 163.7907874363046
+      "currentPrice": 171.11,
+      "marketValue": 22705.679293,
+      "unrealizedPl": 386.146495,
+      "unrealizedPlPct": 1.73,
+      "stopPrice": 162.75306458043033
     },
     {
       "symbol": "WMT",
       "qty": 175.726335,
       "avgEntryPrice": 126.67,
-      "currentPrice": 128.92,
-      "marketValue": 22654.639108,
-      "unrealizedPl": 395.384254,
-      "unrealizedPlPct": 1.7760000000000002,
-      "stopPrice": 120.93850036879546
+      "currentPrice": 127.105,
+      "marketValue": 22335.69581,
+      "unrealizedPl": 76.440956,
+      "unrealizedPlPct": 0.34299999999999997,
+      "stopPrice": 120.92176718164218
     }
   ],
   "orders": [
@@ -99,28 +99,28 @@
   ],
   "decisions": [
     {
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "symbol": "AAPL",
       "action": "Stop ATR activo",
-      "reason": "Stop calculado en 333.52"
+      "reason": "Stop calculado en 334.08"
     },
     {
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "symbol": "COST",
       "action": "Stop ATR activo",
-      "reason": "Stop calculado en 1055.04"
+      "reason": "Stop calculado en 1056.35"
     },
     {
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "symbol": "PG",
       "action": "Stop ATR activo",
-      "reason": "Stop calculado en 163.79"
+      "reason": "Stop calculado en 162.75"
     },
     {
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "symbol": "WMT",
       "action": "Stop ATR activo",
-      "reason": "Stop calculado en 120.94"
+      "reason": "Stop calculado en 120.92"
     }
   ]
 }
