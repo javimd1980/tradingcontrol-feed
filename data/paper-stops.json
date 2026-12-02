@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T17:44:45.399Z",
+  "updatedAt": "2026-12-02T18:17:12.485Z",
   "asOfDate": "2026-12-02",
   "connection": {
     "broker": "Alpaca Paper",
@@ -7,10 +7,10 @@
     "status": "connected"
   },
   "account": {
-    "equity": 101139.51,
+    "equity": 101083,
     "lastEquity": 100440.17770153,
     "cash": 10280.79,
-    "buyingPower": 111420.3,
+    "buyingPower": 111363.79,
     "initialEquity": 100000
   },
   "positions": [
@@ -18,40 +18,40 @@
       "symbol": "AAPL",
       "qty": 65.521258,
       "avgEntryPrice": 349.38,
-      "currentPrice": 351.64,
-      "marketValue": 23039.895163,
-      "unrealizedPl": 148.078043,
-      "unrealizedPlPct": 0.647,
+      "currentPrice": 351.17,
+      "marketValue": 23009.100172,
+      "unrealizedPl": 117.283052,
+      "unrealizedPlPct": 0.512,
       "stopPrice": 334.7652002466015
     },
     {
       "symbol": "COST",
       "qty": 20.373791,
       "avgEntryPrice": 1092.02055,
-      "currentPrice": 1089.82,
-      "marketValue": 22203.764908,
-      "unrealizedPl": -44.833545,
-      "unrealizedPlPct": -0.202,
-      "stopPrice": 1056.9522556147895
+      "currentPrice": 1090.91,
+      "marketValue": 22225.97234,
+      "unrealizedPl": -22.626113,
+      "unrealizedPlPct": -0.10200000000000001,
+      "stopPrice": 1056.850827043361
     },
     {
       "symbol": "PG",
       "qty": 132.69639,
       "avgEntryPrice": 168.2,
-      "currentPrice": 173.97,
-      "marketValue": 23085.190968,
-      "unrealizedPl": 765.65817,
-      "unrealizedPlPct": 3.4299999999999997,
-      "stopPrice": 165.7570826791539
+      "currentPrice": 173.94,
+      "marketValue": 23081.210077,
+      "unrealizedPl": 761.677279,
+      "unrealizedPlPct": 3.4130000000000003,
+      "stopPrice": 165.7035112505825
     },
     {
       "symbol": "WMT",
       "qty": 175.726335,
       "avgEntryPrice": 126.67,
-      "currentPrice": 128.21,
-      "marketValue": 22529.87341,
-      "unrealizedPl": 270.618556,
-      "unrealizedPlPct": 1.216,
+      "currentPrice": 127.9599,
+      "marketValue": 22485.924254,
+      "unrealizedPl": 226.6694,
+      "unrealizedPlPct": 1.018,
       "stopPrice": 121.0447528673058
     }
   ],
@@ -108,13 +108,13 @@
       "date": "2026-12-02",
       "symbol": "COST",
       "action": "Stop ATR activo",
-      "reason": "Stop calculado en 1056.95"
+      "reason": "Stop calculado en 1056.85"
     },
     {
       "date": "2026-12-02",
       "symbol": "PG",
       "action": "Stop ATR activo",
-      "reason": "Stop calculado en 165.76"
+      "reason": "Stop calculado en 165.70"
     },
     {
       "date": "2026-12-02",
@@ -130,33 +130,46 @@
     "asOfDate": "2026-12-02",
     "summary": {
       "positionsCount": 1,
-      "costBasisTotal": 534,
-      "marketValueTotal": 1320.72,
-      "unrealizedPnl": 786.72,
-      "unrealizedPnlPct": 147.33,
-      "warningsCount": 0
+      "costBasisTotal": 49.64,
+      "marketValueTotal": 56.15,
+      "unrealizedPnl": 6.51,
+      "unrealizedPnlPct": 13.11,
+      "warningsCount": 3
     },
     "positions": [
       {
-        "id": "es-san-1",
-        "symbol": "SAN.MC",
-        "name": "Banco Santander",
-        "entryDate": "2026-10-15",
-        "qty": 120,
-        "avgEntryPrice": 4.45,
-        "lastPrice": 11.006,
-        "atr14": 0.3298,
-        "initialStopPrice": 3.7905,
-        "trailingStopPrice": 11.2096,
-        "activeStopPrice": 11.2096,
-        "stopStatus": "triggered",
-        "costBasis": 534,
-        "marketValue": 1320.72,
-        "unrealizedPnl": 786.72,
-        "unrealizedPnlPct": 147.33,
+        "id": "ccep-1",
+        "symbol": "CCEP.MC",
+        "name": "Coca-Cola Europacific Partners",
+        "entryDate": "2026-01-21",
+        "qty": 0.51611516,
+        "avgEntryPrice": 96.1801,
+        "lastPrice": 108.8,
+        "atr14": 2.5822,
+        "initialStopPrice": 91.0157,
+        "trailingStopPrice": 102.3445,
+        "activeStopPrice": 102.3445,
+        "stopStatus": "active",
+        "costBasis": 49.64,
+        "marketValue": 56.15,
+        "unrealizedPnl": 6.51,
+        "unrealizedPnlPct": 13.12,
         "warning": null
       }
     ],
-    "errors": []
+    "errors": [
+      {
+        "symbol": "ANT.MC",
+        "error": "No data found, symbol may be delisted"
+      },
+      {
+        "symbol": "KO.MC",
+        "error": "No data found, symbol may be delisted"
+      },
+      {
+        "symbol": "GC=F.MC",
+        "error": "No data found, symbol may be delisted"
+      }
+    ]
   }
 }
