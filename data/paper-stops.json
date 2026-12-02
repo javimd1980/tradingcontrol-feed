@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T17:44:46.700Z",
+  "updatedAt": "2026-12-02T09:33:28.059Z",
   "asOfDate": "2026-12-01",
   "connection": {
     "broker": "Alpaca Paper",
@@ -7,10 +7,10 @@
     "status": "connected"
   },
   "account": {
-    "equity": 100167.26,
-    "lastEquity": 101274.37164288,
+    "equity": 101107.52,
+    "lastEquity": 100440.17770153,
     "cash": 10280.79,
-    "buyingPower": 110448.05,
+    "buyingPower": 111388.31,
     "initialEquity": 100000
   },
   "positions": [
@@ -18,41 +18,41 @@
       "symbol": "AAPL",
       "qty": 65.521258,
       "avgEntryPrice": 349.38,
-      "currentPrice": 350.84,
-      "marketValue": 22987.478157,
-      "unrealizedPl": 95.661037,
-      "unrealizedPlPct": 0.418,
-      "stopPrice": 334.07598396578254
+      "currentPrice": 353.41,
+      "marketValue": 23155.86779,
+      "unrealizedPl": 264.05067,
+      "unrealizedPlPct": 1.153,
+      "stopPrice": 334.07636949634013
     },
     {
       "symbol": "COST",
       "qty": 20.373791,
       "avgEntryPrice": 1092.02055,
-      "currentPrice": 1072.83,
-      "marketValue": 21857.614199,
-      "unrealizedPl": -390.984254,
-      "unrealizedPlPct": -1.757,
-      "stopPrice": 1056.3541882715156
+      "currentPrice": 1084.42,
+      "marketValue": 22093.746436,
+      "unrealizedPl": -154.852017,
+      "unrealizedPlPct": -0.696,
+      "stopPrice": 1056.2654637390042
     },
     {
       "symbol": "PG",
       "qty": 132.69639,
       "avgEntryPrice": 168.2,
-      "currentPrice": 171.11,
-      "marketValue": 22705.679293,
-      "unrealizedPl": 386.146495,
-      "unrealizedPlPct": 1.73,
-      "stopPrice": 162.75306458043033
+      "currentPrice": 173.3,
+      "marketValue": 22996.284387,
+      "unrealizedPl": 676.751589,
+      "unrealizedPlPct": 3.032,
+      "stopPrice": 164.92147365447346
     },
     {
       "symbol": "WMT",
       "qty": 175.726335,
       "avgEntryPrice": 126.67,
-      "currentPrice": 127.105,
-      "marketValue": 22335.69581,
-      "unrealizedPl": 76.440956,
-      "unrealizedPlPct": 0.34299999999999997,
-      "stopPrice": 120.92176718164218
+      "currentPrice": 128.5,
+      "marketValue": 22580.834048,
+      "unrealizedPl": 321.579194,
+      "unrealizedPlPct": 1.4449999999999998,
+      "stopPrice": 120.8981953955601
     }
   ],
   "orders": [
@@ -108,19 +108,55 @@
       "date": "2026-12-01",
       "symbol": "COST",
       "action": "Stop ATR activo",
-      "reason": "Stop calculado en 1056.35"
+      "reason": "Stop calculado en 1056.27"
     },
     {
       "date": "2026-12-01",
       "symbol": "PG",
       "action": "Stop ATR activo",
-      "reason": "Stop calculado en 162.75"
+      "reason": "Stop calculado en 164.92"
     },
     {
       "date": "2026-12-01",
       "symbol": "WMT",
       "action": "Stop ATR activo",
-      "reason": "Stop calculado en 120.92"
+      "reason": "Stop calculado en 120.90"
     }
-  ]
+  ],
+  "spainSimulation": {
+    "source": "Revolut (manual / sin API)",
+    "market": "BME / .MC",
+    "currency": "EUR",
+    "asOfDate": "2026-12-02",
+    "summary": {
+      "positionsCount": 1,
+      "costBasisTotal": 534,
+      "marketValueTotal": 1322.64,
+      "unrealizedPnl": 788.64,
+      "unrealizedPnlPct": 147.69,
+      "warningsCount": 0
+    },
+    "positions": [
+      {
+        "id": "es-san-1",
+        "symbol": "SAN.MC",
+        "name": "Banco Santander",
+        "entryDate": "2026-10-15",
+        "qty": 120,
+        "avgEntryPrice": 4.45,
+        "lastPrice": 11.022,
+        "atr14": 0.3216,
+        "initialStopPrice": 3.8067,
+        "trailingStopPrice": 11.2299,
+        "activeStopPrice": 11.2299,
+        "stopStatus": "triggered",
+        "costBasis": 534,
+        "marketValue": 1322.64,
+        "unrealizedPnl": 788.64,
+        "unrealizedPnlPct": 147.69,
+        "warning": null
+      }
+    ],
+    "errors": []
+  }
 }
