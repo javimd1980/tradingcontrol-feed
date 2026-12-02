@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T18:17:12.485Z",
+  "updatedAt": "2026-12-02T18:43:38.360Z",
   "asOfDate": "2026-12-02",
   "connection": {
     "broker": "Alpaca Paper",
@@ -7,10 +7,10 @@
     "status": "connected"
   },
   "account": {
-    "equity": 101083,
+    "equity": 101044.79,
     "lastEquity": 100440.17770153,
     "cash": 10280.79,
-    "buyingPower": 111363.79,
+    "buyingPower": 111325.58,
     "initialEquity": 100000
   },
   "positions": [
@@ -18,40 +18,40 @@
       "symbol": "AAPL",
       "qty": 65.521258,
       "avgEntryPrice": 349.38,
-      "currentPrice": 351.17,
-      "marketValue": 23009.100172,
-      "unrealizedPl": 117.283052,
-      "unrealizedPlPct": 0.512,
+      "currentPrice": 351.4,
+      "marketValue": 23024.170061,
+      "unrealizedPl": 132.352941,
+      "unrealizedPlPct": 0.5780000000000001,
       "stopPrice": 334.7652002466015
     },
     {
       "symbol": "COST",
       "qty": 20.373791,
       "avgEntryPrice": 1092.02055,
-      "currentPrice": 1090.91,
-      "marketValue": 22225.97234,
-      "unrealizedPl": -22.626113,
-      "unrealizedPlPct": -0.10200000000000001,
+      "currentPrice": 1089.565,
+      "marketValue": 22198.569591,
+      "unrealizedPl": -50.028862,
+      "unrealizedPlPct": -0.22499999999999998,
       "stopPrice": 1056.850827043361
     },
     {
       "symbol": "PG",
       "qty": 132.69639,
       "avgEntryPrice": 168.2,
-      "currentPrice": 173.94,
-      "marketValue": 23081.210077,
-      "unrealizedPl": 761.677279,
-      "unrealizedPlPct": 3.4130000000000003,
-      "stopPrice": 165.7035112505825
+      "currentPrice": 174.11,
+      "marketValue": 23103.768463,
+      "unrealizedPl": 784.235665,
+      "unrealizedPlPct": 3.514,
+      "stopPrice": 165.8574398220111
     },
     {
       "symbol": "WMT",
       "qty": 175.726335,
       "avgEntryPrice": 126.67,
-      "currentPrice": 127.9599,
-      "marketValue": 22485.924254,
-      "unrealizedPl": 226.6694,
-      "unrealizedPlPct": 1.018,
+      "currentPrice": 127.6843,
+      "marketValue": 22437.494076,
+      "unrealizedPl": 178.239222,
+      "unrealizedPlPct": 0.8009999999999999,
       "stopPrice": 121.0447528673058
     }
   ],
@@ -114,7 +114,7 @@
       "date": "2026-12-02",
       "symbol": "PG",
       "action": "Stop ATR activo",
-      "reason": "Stop calculado en 165.70"
+      "reason": "Stop calculado en 165.86"
     },
     {
       "date": "2026-12-02",
@@ -125,50 +125,79 @@
   ],
   "spainSimulation": {
     "source": "Revolut (manual / sin API)",
-    "market": "BME / .MC",
     "currency": "EUR",
     "asOfDate": "2026-12-02",
     "summary": {
-      "positionsCount": 1,
-      "costBasisTotal": 49.64,
-      "marketValueTotal": 56.15,
-      "unrealizedPnl": 6.51,
-      "unrealizedPnlPct": 13.11,
-      "warningsCount": 3
+      "positionsCount": 3,
+      "costBasisTotal": 158.52,
+      "marketValueTotal": 170.77,
+      "unrealizedPnl": 12.25,
+      "unrealizedPnlPct": 7.73,
+      "warningsCount": 1
     },
     "positions": [
       {
+        "id": "ko-1",
+        "symbol": "KO",
+        "name": "The Coca-Cola Company",
+        "entryDate": "2026-01-21",
+        "qty": 0.72337068,
+        "avgEntryPrice": 75.162,
+        "lastPrice": 95.54,
+        "atr14": 1.9008,
+        "initialStopPrice": 71.3605,
+        "trailingStopPrice": 94.7281,
+        "activeStopPrice": 94.7281,
+        "stopStatus": "active",
+        "costBasis": 54.37,
+        "marketValue": 69.11,
+        "unrealizedPnl": 14.74,
+        "unrealizedPnlPct": 27.11,
+        "warning": null
+      },
+      {
         "id": "ccep-1",
-        "symbol": "CCEP.MC",
+        "symbol": "CCEP",
         "name": "Coca-Cola Europacific Partners",
         "entryDate": "2026-01-21",
         "qty": 0.51611516,
         "avgEntryPrice": 96.1801,
-        "lastPrice": 108.8,
-        "atr14": 2.5822,
-        "initialStopPrice": 91.0157,
-        "trailingStopPrice": 102.3445,
-        "activeStopPrice": 102.3445,
+        "lastPrice": 118.495,
+        "atr14": 2.6622,
+        "initialStopPrice": 90.8558,
+        "trailingStopPrice": 112.5346,
+        "activeStopPrice": 112.5346,
         "stopStatus": "active",
         "costBasis": 49.64,
-        "marketValue": 56.15,
-        "unrealizedPnl": 6.51,
-        "unrealizedPnlPct": 13.12,
+        "marketValue": 61.16,
+        "unrealizedPnl": 11.52,
+        "unrealizedPnlPct": 23.2,
+        "warning": null
+      },
+      {
+        "id": "gold-1",
+        "symbol": "GC=F",
+        "name": "Oro (XAU)",
+        "entryDate": "2026-01-26",
+        "qty": 0.011,
+        "avgEntryPrice": 4955.54,
+        "lastPrice": 3681.7,
+        "atr14": 111.7763,
+        "initialStopPrice": 4731.9873,
+        "trailingStopPrice": 4676.0992,
+        "activeStopPrice": 4731.9873,
+        "stopStatus": "triggered",
+        "costBasis": 54.51,
+        "marketValue": 40.5,
+        "unrealizedPnl": -14.01,
+        "unrealizedPnlPct": -25.71,
         "warning": null
       }
     ],
     "errors": [
       {
-        "symbol": "ANT.MC",
-        "error": "No data found, symbol may be delisted"
-      },
-      {
-        "symbol": "KO.MC",
-        "error": "No data found, symbol may be delisted"
-      },
-      {
-        "symbol": "GC=F.MC",
-        "error": "No data found, symbol may be delisted"
+        "symbol": "ANT",
+        "error": "Velas insuficientes para calcular ATR"
       }
     ]
   }
