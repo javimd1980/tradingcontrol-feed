@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T17:51:50.497Z",
+  "updatedAt": "2026-12-03T22:41:19.901Z",
   "asOfDate": "2026-12-03",
   "connection": {
     "broker": "Alpaca Paper",
@@ -7,10 +7,10 @@
     "status": "connected"
   },
   "account": {
-    "equity": 100386.63,
+    "equity": 100685.23,
     "lastEquity": 100874.43385369,
     "cash": 10280.79,
-    "buyingPower": 110667.42,
+    "buyingPower": 110966.02,
     "initialEquity": 100000
   },
   "positions": [
@@ -18,40 +18,40 @@
       "symbol": "AAPL",
       "qty": 65.521258,
       "avgEntryPrice": 349.38,
-      "currentPrice": 345.61,
-      "marketValue": 22644.801977,
-      "unrealizedPl": -247.015143,
-      "unrealizedPlPct": -1.079,
+      "currentPrice": 346.7,
+      "marketValue": 22716.220149,
+      "unrealizedPl": -175.596971,
+      "unrealizedPlPct": -0.767,
       "stopPrice": 334.7591483760682
     },
     {
       "symbol": "COST",
       "qty": 20.373791,
       "avgEntryPrice": 1092.02055,
-      "currentPrice": 1096.455,
-      "marketValue": 22338.945011,
-      "unrealizedPl": 90.346558,
-      "unrealizedPlPct": 0.406,
+      "currentPrice": 1094.9,
+      "marketValue": 22307.263766,
+      "unrealizedPl": 58.665313,
+      "unrealizedPlPct": 0.264,
       "stopPrice": 1055.8822442483138
     },
     {
       "symbol": "PG",
       "qty": 132.69639,
       "avgEntryPrice": 168.2,
-      "currentPrice": 173.91,
-      "marketValue": 23077.229185,
-      "unrealizedPl": 757.696387,
-      "unrealizedPlPct": 3.395,
-      "stopPrice": 165.98147257548038
+      "currentPrice": 175,
+      "marketValue": 23221.86825,
+      "unrealizedPl": 902.335452,
+      "unrealizedPlPct": 4.043,
+      "stopPrice": 166.87004400405183
     },
     {
       "symbol": "WMT",
       "qty": 175.726335,
       "avgEntryPrice": 126.67,
-      "currentPrice": 125.45,
-      "marketValue": 22044.868726,
-      "unrealizedPl": -214.386128,
-      "unrealizedPlPct": -0.963,
+      "currentPrice": 126.1,
+      "marketValue": 22159.090844,
+      "unrealizedPl": -100.16401,
+      "unrealizedPlPct": -0.44999999999999996,
       "stopPrice": 121.16167062015887
     }
   ],
@@ -114,7 +114,7 @@
       "date": "2026-12-03",
       "symbol": "PG",
       "action": "Stop ATR activo",
-      "reason": "Stop calculado en 165.98"
+      "reason": "Stop calculado en 166.87"
     },
     {
       "date": "2026-12-03",
@@ -127,15 +127,47 @@
     "source": "Revolut (manual / sin API)",
     "currency": "EUR",
     "asOfDate": "2026-12-03",
+    "fxUsdToEur": 0.9243,
     "summary": {
-      "positionsCount": 3,
-      "costBasisTotal": 158.52,
-      "marketValueTotal": 171.48,
-      "unrealizedPnl": 12.96,
-      "unrealizedPnlPct": 8.18,
+      "positionsCount": 4,
+      "costBasisTotal": 410.15,
+      "marketValueTotal": 501.3,
+      "unrealizedPnl": 91.15,
+      "unrealizedPnlPct": 22.22,
       "warningsCount": 1
     },
     "positions": [
+      {
+        "id": "ant-1",
+        "symbol": "ANT",
+        "name": "Anthropic",
+        "entryDate": "2026-11-19",
+        "qty": 2.71718943,
+        "avgEntryPrice": 92.6067,
+        "lastPrice": 121.04,
+        "atr14": null,
+        "initialStopPrice": 92.6067,
+        "trailingStopPrice": 121.04,
+        "activeStopPrice": 121.04,
+        "stopStatus": "triggered",
+        "costBasis": 251.63,
+        "marketValue": 328.89,
+        "unrealizedPnl": 77.26,
+        "unrealizedPnlPct": 30.7,
+        "warning": "Velas insuficientes para ATR14; se muestra la posición sin stops ATR.",
+        "purchases": [
+          {
+            "date": "2026-11-19",
+            "qty": 1,
+            "costEur": 84.1
+          },
+          {
+            "date": "2026-11-19",
+            "qty": 1.71718943,
+            "costEur": 167.53
+          }
+        ]
+      },
       {
         "id": "ko-1",
         "symbol": "KO",
@@ -143,16 +175,16 @@
         "entryDate": "2026-01-21",
         "qty": 0.72337068,
         "avgEntryPrice": 75.162,
-        "lastPrice": 94.3601,
-        "atr14": 1.867,
-        "initialStopPrice": 71.4279,
-        "trailingStopPrice": 94.8124,
-        "activeStopPrice": 94.8124,
-        "stopStatus": "triggered",
+        "lastPrice": 94.85,
+        "atr14": 1.8677,
+        "initialStopPrice": 71.4265,
+        "trailingStopPrice": 94.8106,
+        "activeStopPrice": 94.8106,
+        "stopStatus": "active",
         "costBasis": 54.37,
-        "marketValue": 68.26,
-        "unrealizedPnl": 13.89,
-        "unrealizedPnlPct": 25.54,
+        "marketValue": 68.61,
+        "unrealizedPnl": 14.24,
+        "unrealizedPnlPct": 26.19,
         "warning": null,
         "purchases": [
           {
@@ -174,16 +206,16 @@
         "entryDate": "2026-01-21",
         "qty": 0.51611516,
         "avgEntryPrice": 96.1801,
-        "lastPrice": 119.6075,
-        "atr14": 2.6843,
-        "initialStopPrice": 90.8116,
-        "trailingStopPrice": 112.8968,
-        "activeStopPrice": 112.8968,
+        "lastPrice": 121,
+        "atr14": 2.7774,
+        "initialStopPrice": 90.6252,
+        "trailingStopPrice": 114.0564,
+        "activeStopPrice": 114.0564,
         "stopStatus": "active",
         "costBasis": 49.64,
-        "marketValue": 61.73,
-        "unrealizedPnl": 12.09,
-        "unrealizedPnlPct": 24.36,
+        "marketValue": 62.45,
+        "unrealizedPnl": 12.81,
+        "unrealizedPnlPct": 25.81,
         "warning": null,
         "purchases": [
           {
@@ -210,16 +242,16 @@
         "entryDate": "2026-01-26",
         "qty": 0.011,
         "avgEntryPrice": 4955.54,
-        "lastPrice": 3772.1001,
+        "lastPrice": 3758.8,
         "atr14": 113.8622,
         "initialStopPrice": 4727.8156,
         "trailingStopPrice": 4670.8845,
         "activeStopPrice": 4727.8156,
         "stopStatus": "triggered",
         "costBasis": 54.51,
-        "marketValue": 41.49,
-        "unrealizedPnl": -13.02,
-        "unrealizedPnlPct": -23.88,
+        "marketValue": 41.35,
+        "unrealizedPnl": -13.16,
+        "unrealizedPnlPct": -24.15,
         "warning": null,
         "purchases": [
           {
@@ -243,7 +275,7 @@
     "errors": [
       {
         "symbol": "ANT",
-        "error": "Velas insuficientes para calcular ATR"
+        "error": "Velas insuficientes para ATR14; se muestra la posición sin stops ATR."
       }
     ],
     "equityCurve": [
@@ -253,7 +285,7 @@
         "marketValueEur": 0,
         "unrealizedPnlEur": -69.31,
         "unrealizedPnlPct": -100,
-        "fxUsdToEur": null
+        "fxUsdToEur": 0.9243
       },
       {
         "date": "2026-01-26",
@@ -261,7 +293,7 @@
         "marketValueEur": 0,
         "unrealizedPnlEur": -99.32,
         "unrealizedPnlPct": -100,
-        "fxUsdToEur": null
+        "fxUsdToEur": 0.9243
       },
       {
         "date": "2026-02-04",
@@ -269,7 +301,7 @@
         "marketValueEur": 0,
         "unrealizedPnlEur": -109.32,
         "unrealizedPnlPct": -100,
-        "fxUsdToEur": null
+        "fxUsdToEur": 0.9243
       },
       {
         "date": "2026-05-27",
@@ -277,7 +309,7 @@
         "marketValueEur": 0,
         "unrealizedPnlEur": -119.32,
         "unrealizedPnlPct": -100,
-        "fxUsdToEur": null
+        "fxUsdToEur": 0.9243
       },
       {
         "date": "2026-05-28",
@@ -285,1007 +317,1007 @@
         "marketValueEur": 0,
         "unrealizedPnlEur": -154.02,
         "unrealizedPnlPct": -100,
-        "fxUsdToEur": null
+        "fxUsdToEur": 0.9243
       },
       {
         "date": "2026-06-08",
         "costBasisEur": 154.02,
-        "marketValueEur": 154.69,
-        "unrealizedPnlEur": 0.67,
-        "unrealizedPnlPct": 0.44,
-        "fxUsdToEur": null
+        "marketValueEur": 134.18,
+        "unrealizedPnlEur": -19.84,
+        "unrealizedPnlPct": -12.88,
+        "fxUsdToEur": 0.8674
       },
       {
         "date": "2026-06-09",
         "costBasisEur": 154.02,
-        "marketValueEur": 155.99,
-        "unrealizedPnlEur": 1.97,
-        "unrealizedPnlPct": 1.28,
-        "fxUsdToEur": null
+        "marketValueEur": 135.22,
+        "unrealizedPnlEur": -18.8,
+        "unrealizedPnlPct": -12.2,
+        "fxUsdToEur": 0.8669
       },
       {
         "date": "2026-06-10",
         "costBasisEur": 154.02,
-        "marketValueEur": 156.26,
-        "unrealizedPnlEur": 2.24,
-        "unrealizedPnlPct": 1.45,
-        "fxUsdToEur": null
+        "marketValueEur": 135.46,
+        "unrealizedPnlEur": -18.56,
+        "unrealizedPnlPct": -12.05,
+        "fxUsdToEur": 0.8669
       },
       {
         "date": "2026-06-11",
         "costBasisEur": 154.02,
-        "marketValueEur": 155.37,
-        "unrealizedPnlEur": 1.35,
-        "unrealizedPnlPct": 0.88,
-        "fxUsdToEur": null
+        "marketValueEur": 134.22,
+        "unrealizedPnlEur": -19.8,
+        "unrealizedPnlPct": -12.86,
+        "fxUsdToEur": 0.8639
       },
       {
         "date": "2026-06-12",
         "costBasisEur": 154.02,
-        "marketValueEur": 157.66,
-        "unrealizedPnlEur": 3.64,
-        "unrealizedPnlPct": 2.36,
-        "fxUsdToEur": null
+        "marketValueEur": 136.2,
+        "unrealizedPnlEur": -17.82,
+        "unrealizedPnlPct": -11.57,
+        "fxUsdToEur": 0.8639
       },
       {
         "date": "2026-06-15",
         "costBasisEur": 154.02,
-        "marketValueEur": 157.7,
-        "unrealizedPnlEur": 3.68,
-        "unrealizedPnlPct": 2.39,
-        "fxUsdToEur": null
+        "marketValueEur": 136.02,
+        "unrealizedPnlEur": -18,
+        "unrealizedPnlPct": -11.69,
+        "fxUsdToEur": 0.8625
       },
       {
         "date": "2026-06-16",
         "costBasisEur": 154.02,
-        "marketValueEur": 157.19,
-        "unrealizedPnlEur": 3.17,
-        "unrealizedPnlPct": 2.06,
-        "fxUsdToEur": null
+        "marketValueEur": 135.39,
+        "unrealizedPnlEur": -18.63,
+        "unrealizedPnlPct": -12.09,
+        "fxUsdToEur": 0.8613
       },
       {
         "date": "2026-06-17",
         "costBasisEur": 154.02,
-        "marketValueEur": 156.14,
-        "unrealizedPnlEur": 2.12,
-        "unrealizedPnlPct": 1.38,
-        "fxUsdToEur": null
+        "marketValueEur": 135.69,
+        "unrealizedPnlEur": -18.33,
+        "unrealizedPnlPct": -11.9,
+        "fxUsdToEur": 0.869
       },
       {
         "date": "2026-06-18",
         "costBasisEur": 154.02,
-        "marketValueEur": 154.16,
-        "unrealizedPnlEur": 0.14,
-        "unrealizedPnlPct": 0.09,
-        "fxUsdToEur": null
+        "marketValueEur": 134.54,
+        "unrealizedPnlEur": -19.48,
+        "unrealizedPnlPct": -12.65,
+        "fxUsdToEur": 0.8727
       },
       {
         "date": "2026-06-22",
         "costBasisEur": 154.02,
-        "marketValueEur": 153.81,
-        "unrealizedPnlEur": -0.21,
-        "unrealizedPnlPct": -0.13,
-        "fxUsdToEur": null
+        "marketValueEur": 134.6,
+        "unrealizedPnlEur": -19.42,
+        "unrealizedPnlPct": -12.61,
+        "fxUsdToEur": 0.8751
       },
       {
         "date": "2026-06-23",
         "costBasisEur": 154.02,
-        "marketValueEur": 154.2,
-        "unrealizedPnlEur": 0.18,
-        "unrealizedPnlPct": 0.12,
-        "fxUsdToEur": null
+        "marketValueEur": 135.5,
+        "unrealizedPnlEur": -18.52,
+        "unrealizedPnlPct": -12.02,
+        "fxUsdToEur": 0.8788
       },
       {
         "date": "2026-06-24",
         "costBasisEur": 154.02,
-        "marketValueEur": 153.39,
-        "unrealizedPnlEur": -0.63,
-        "unrealizedPnlPct": -0.41,
-        "fxUsdToEur": null
+        "marketValueEur": 135.1,
+        "unrealizedPnlEur": -18.92,
+        "unrealizedPnlPct": -12.29,
+        "fxUsdToEur": 0.8807
       },
       {
         "date": "2026-06-25",
         "costBasisEur": 154.02,
-        "marketValueEur": 154.1,
-        "unrealizedPnlEur": 0.08,
-        "unrealizedPnlPct": 0.05,
-        "fxUsdToEur": null
+        "marketValueEur": 135.63,
+        "unrealizedPnlEur": -18.39,
+        "unrealizedPnlPct": -11.94,
+        "fxUsdToEur": 0.8802
       },
       {
         "date": "2026-06-26",
         "costBasisEur": 154.02,
-        "marketValueEur": 157.26,
-        "unrealizedPnlEur": 3.24,
-        "unrealizedPnlPct": 2.11,
-        "fxUsdToEur": null
+        "marketValueEur": 138.42,
+        "unrealizedPnlEur": -15.6,
+        "unrealizedPnlPct": -10.13,
+        "fxUsdToEur": 0.8802
       },
       {
         "date": "2026-06-29",
         "costBasisEur": 154.02,
-        "marketValueEur": 156.54,
-        "unrealizedPnlEur": 2.52,
-        "unrealizedPnlPct": 1.64,
-        "fxUsdToEur": null
+        "marketValueEur": 137.05,
+        "unrealizedPnlEur": -16.97,
+        "unrealizedPnlPct": -11.02,
+        "fxUsdToEur": 0.8755
       },
       {
         "date": "2026-06-30",
         "costBasisEur": 154.02,
-        "marketValueEur": 154.86,
-        "unrealizedPnlEur": 0.84,
-        "unrealizedPnlPct": 0.55,
-        "fxUsdToEur": null
+        "marketValueEur": 135.68,
+        "unrealizedPnlEur": -18.34,
+        "unrealizedPnlPct": -11.91,
+        "fxUsdToEur": 0.8762
       },
       {
         "date": "2026-07-01",
         "costBasisEur": 154.02,
-        "marketValueEur": 158.47,
-        "unrealizedPnlEur": 4.45,
-        "unrealizedPnlPct": 2.89,
-        "fxUsdToEur": null
+        "marketValueEur": 139.28,
+        "unrealizedPnlEur": -14.74,
+        "unrealizedPnlPct": -9.57,
+        "fxUsdToEur": 0.8789
       },
       {
         "date": "2026-07-02",
         "costBasisEur": 154.02,
-        "marketValueEur": 161.27,
-        "unrealizedPnlEur": 7.25,
-        "unrealizedPnlPct": 4.71,
-        "fxUsdToEur": null
+        "marketValueEur": 141.18,
+        "unrealizedPnlEur": -12.84,
+        "unrealizedPnlPct": -8.33,
+        "fxUsdToEur": 0.8755
       },
       {
         "date": "2026-07-06",
         "costBasisEur": 154.02,
-        "marketValueEur": 161.06,
-        "unrealizedPnlEur": 7.04,
-        "unrealizedPnlPct": 4.57,
-        "fxUsdToEur": null
+        "marketValueEur": 140.77,
+        "unrealizedPnlEur": -13.25,
+        "unrealizedPnlPct": -8.6,
+        "fxUsdToEur": 0.874
       },
       {
         "date": "2026-07-07",
         "costBasisEur": 154.02,
-        "marketValueEur": 161.5,
-        "unrealizedPnlEur": 7.48,
-        "unrealizedPnlPct": 4.85,
-        "fxUsdToEur": null
+        "marketValueEur": 141.62,
+        "unrealizedPnlEur": -12.4,
+        "unrealizedPnlPct": -8.05,
+        "fxUsdToEur": 0.8769
       },
       {
         "date": "2026-07-08",
         "costBasisEur": 154.02,
-        "marketValueEur": 159.65,
-        "unrealizedPnlEur": 5.63,
-        "unrealizedPnlPct": 3.66,
-        "fxUsdToEur": null
+        "marketValueEur": 139.77,
+        "unrealizedPnlEur": -14.25,
+        "unrealizedPnlPct": -9.25,
+        "fxUsdToEur": 0.8755
       },
       {
         "date": "2026-07-09",
         "costBasisEur": 154.02,
-        "marketValueEur": 159.56,
-        "unrealizedPnlEur": 5.54,
-        "unrealizedPnlPct": 3.6,
-        "fxUsdToEur": null
+        "marketValueEur": 139.56,
+        "unrealizedPnlEur": -14.46,
+        "unrealizedPnlPct": -9.39,
+        "fxUsdToEur": 0.8746
       },
       {
         "date": "2026-07-10",
         "costBasisEur": 154.02,
-        "marketValueEur": 160.27,
-        "unrealizedPnlEur": 6.25,
-        "unrealizedPnlPct": 4.06,
-        "fxUsdToEur": null
+        "marketValueEur": 140.18,
+        "unrealizedPnlEur": -13.84,
+        "unrealizedPnlPct": -8.99,
+        "fxUsdToEur": 0.8746
       },
       {
         "date": "2026-07-13",
         "costBasisEur": 154.02,
-        "marketValueEur": 159.71,
-        "unrealizedPnlEur": 5.69,
-        "unrealizedPnlPct": 3.7,
-        "fxUsdToEur": null
+        "marketValueEur": 140.29,
+        "unrealizedPnlEur": -13.73,
+        "unrealizedPnlPct": -8.91,
+        "fxUsdToEur": 0.8784
       },
       {
         "date": "2026-07-14",
         "costBasisEur": 154.02,
-        "marketValueEur": 159.31,
-        "unrealizedPnlEur": 5.29,
-        "unrealizedPnlPct": 3.44,
-        "fxUsdToEur": null
+        "marketValueEur": 139.45,
+        "unrealizedPnlEur": -14.57,
+        "unrealizedPnlPct": -9.46,
+        "fxUsdToEur": 0.8753
       },
       {
         "date": "2026-07-15",
         "costBasisEur": 154.02,
-        "marketValueEur": 158.14,
-        "unrealizedPnlEur": 4.12,
-        "unrealizedPnlPct": 2.68,
-        "fxUsdToEur": null
+        "marketValueEur": 137.87,
+        "unrealizedPnlEur": -16.15,
+        "unrealizedPnlPct": -10.49,
+        "fxUsdToEur": 0.8718
       },
       {
         "date": "2026-07-16",
         "costBasisEur": 154.02,
-        "marketValueEur": 160.08,
-        "unrealizedPnlEur": 6.06,
-        "unrealizedPnlPct": 3.93,
-        "fxUsdToEur": null
+        "marketValueEur": 139.87,
+        "unrealizedPnlEur": -14.15,
+        "unrealizedPnlPct": -9.19,
+        "fxUsdToEur": 0.8738
       },
       {
         "date": "2026-07-17",
         "costBasisEur": 154.02,
-        "marketValueEur": 157.49,
-        "unrealizedPnlEur": 3.47,
-        "unrealizedPnlPct": 2.25,
-        "fxUsdToEur": null
+        "marketValueEur": 137.61,
+        "unrealizedPnlEur": -16.41,
+        "unrealizedPnlPct": -10.65,
+        "fxUsdToEur": 0.8738
       },
       {
         "date": "2026-07-20",
         "costBasisEur": 154.02,
-        "marketValueEur": 158.36,
-        "unrealizedPnlEur": 4.34,
-        "unrealizedPnlPct": 2.82,
-        "fxUsdToEur": null
+        "marketValueEur": 138.69,
+        "unrealizedPnlEur": -15.33,
+        "unrealizedPnlPct": -9.95,
+        "fxUsdToEur": 0.8758
       },
       {
         "date": "2026-07-21",
         "costBasisEur": 154.02,
-        "marketValueEur": 158.43,
-        "unrealizedPnlEur": 4.41,
-        "unrealizedPnlPct": 2.86,
-        "fxUsdToEur": null
+        "marketValueEur": 138.92,
+        "unrealizedPnlEur": -15.1,
+        "unrealizedPnlPct": -9.8,
+        "fxUsdToEur": 0.8769
       },
       {
         "date": "2026-07-22",
         "costBasisEur": 154.02,
-        "marketValueEur": 159.78,
-        "unrealizedPnlEur": 5.76,
-        "unrealizedPnlPct": 3.74,
-        "fxUsdToEur": null
+        "marketValueEur": 140.01,
+        "unrealizedPnlEur": -14.01,
+        "unrealizedPnlPct": -9.09,
+        "fxUsdToEur": 0.8763
       },
       {
         "date": "2026-07-23",
         "costBasisEur": 154.02,
-        "marketValueEur": 156.75,
-        "unrealizedPnlEur": 2.73,
-        "unrealizedPnlPct": 1.77,
-        "fxUsdToEur": null
+        "marketValueEur": 137.78,
+        "unrealizedPnlEur": -16.24,
+        "unrealizedPnlPct": -10.55,
+        "fxUsdToEur": 0.879
       },
       {
         "date": "2026-07-24",
         "costBasisEur": 154.02,
-        "marketValueEur": 158.52,
-        "unrealizedPnlEur": 4.5,
-        "unrealizedPnlPct": 2.92,
-        "fxUsdToEur": null
+        "marketValueEur": 139.34,
+        "unrealizedPnlEur": -14.68,
+        "unrealizedPnlPct": -9.53,
+        "fxUsdToEur": 0.879
       },
       {
         "date": "2026-07-27",
         "costBasisEur": 154.02,
-        "marketValueEur": 161.76,
-        "unrealizedPnlEur": 7.74,
-        "unrealizedPnlPct": 5.03,
-        "fxUsdToEur": null
+        "marketValueEur": 142.28,
+        "unrealizedPnlEur": -11.74,
+        "unrealizedPnlPct": -7.62,
+        "fxUsdToEur": 0.8796
       },
       {
         "date": "2026-07-28",
         "costBasisEur": 154.02,
-        "marketValueEur": 165.8,
-        "unrealizedPnlEur": 11.78,
-        "unrealizedPnlPct": 7.65,
-        "fxUsdToEur": null
+        "marketValueEur": 145.61,
+        "unrealizedPnlEur": -8.41,
+        "unrealizedPnlPct": -5.46,
+        "fxUsdToEur": 0.8782
       },
       {
         "date": "2026-07-29",
         "costBasisEur": 154.02,
-        "marketValueEur": 166.18,
-        "unrealizedPnlEur": 12.16,
-        "unrealizedPnlPct": 7.89,
-        "fxUsdToEur": null
+        "marketValueEur": 144.92,
+        "unrealizedPnlEur": -9.1,
+        "unrealizedPnlPct": -5.91,
+        "fxUsdToEur": 0.872
       },
       {
         "date": "2026-07-30",
         "costBasisEur": 154.02,
-        "marketValueEur": 166.77,
-        "unrealizedPnlEur": 12.75,
-        "unrealizedPnlPct": 8.28,
-        "fxUsdToEur": null
+        "marketValueEur": 144.72,
+        "unrealizedPnlEur": -9.3,
+        "unrealizedPnlPct": -6.04,
+        "fxUsdToEur": 0.8678
       },
       {
         "date": "2026-07-31",
         "costBasisEur": 154.02,
-        "marketValueEur": 165.03,
-        "unrealizedPnlEur": 11.01,
-        "unrealizedPnlPct": 7.15,
-        "fxUsdToEur": null
+        "marketValueEur": 143.21,
+        "unrealizedPnlEur": -10.81,
+        "unrealizedPnlPct": -7.02,
+        "fxUsdToEur": 0.8678
       },
       {
         "date": "2026-08-03",
         "costBasisEur": 154.02,
-        "marketValueEur": 163.67,
-        "unrealizedPnlEur": 9.65,
-        "unrealizedPnlPct": 6.26,
-        "fxUsdToEur": null
+        "marketValueEur": 142.23,
+        "unrealizedPnlEur": -11.79,
+        "unrealizedPnlPct": -7.66,
+        "fxUsdToEur": 0.869
       },
       {
         "date": "2026-08-04",
         "costBasisEur": 154.02,
-        "marketValueEur": 163.07,
-        "unrealizedPnlEur": 9.05,
-        "unrealizedPnlPct": 5.88,
-        "fxUsdToEur": null
+        "marketValueEur": 141.4,
+        "unrealizedPnlEur": -12.62,
+        "unrealizedPnlPct": -8.19,
+        "fxUsdToEur": 0.8671
       },
       {
         "date": "2026-08-05",
         "costBasisEur": 154.02,
-        "marketValueEur": 166.21,
-        "unrealizedPnlEur": 12.19,
-        "unrealizedPnlPct": 7.91,
-        "fxUsdToEur": null
+        "marketValueEur": 143.81,
+        "unrealizedPnlEur": -10.21,
+        "unrealizedPnlPct": -6.63,
+        "fxUsdToEur": 0.8652
       },
       {
         "date": "2026-08-06",
         "costBasisEur": 154.02,
-        "marketValueEur": 165.99,
-        "unrealizedPnlEur": 11.97,
-        "unrealizedPnlPct": 7.77,
-        "fxUsdToEur": null
+        "marketValueEur": 144.03,
+        "unrealizedPnlEur": -9.99,
+        "unrealizedPnlPct": -6.49,
+        "fxUsdToEur": 0.8677
       },
       {
         "date": "2026-08-07",
         "costBasisEur": 154.02,
-        "marketValueEur": 167.26,
-        "unrealizedPnlEur": 13.24,
-        "unrealizedPnlPct": 8.59,
-        "fxUsdToEur": null
+        "marketValueEur": 145.13,
+        "unrealizedPnlEur": -8.89,
+        "unrealizedPnlPct": -5.77,
+        "fxUsdToEur": 0.8677
       },
       {
         "date": "2026-08-10",
         "costBasisEur": 154.02,
-        "marketValueEur": 166.18,
-        "unrealizedPnlEur": 12.16,
-        "unrealizedPnlPct": 7.89,
-        "fxUsdToEur": null
+        "marketValueEur": 143.92,
+        "unrealizedPnlEur": -10.1,
+        "unrealizedPnlPct": -6.56,
+        "fxUsdToEur": 0.8661
       },
       {
         "date": "2026-08-11",
         "costBasisEur": 154.02,
-        "marketValueEur": 166.38,
-        "unrealizedPnlEur": 12.36,
-        "unrealizedPnlPct": 8.03,
-        "fxUsdToEur": null
+        "marketValueEur": 144.13,
+        "unrealizedPnlEur": -9.89,
+        "unrealizedPnlPct": -6.42,
+        "fxUsdToEur": 0.8663
       },
       {
         "date": "2026-08-12",
         "costBasisEur": 154.02,
-        "marketValueEur": 167.13,
-        "unrealizedPnlEur": 13.11,
-        "unrealizedPnlPct": 8.51,
-        "fxUsdToEur": null
+        "marketValueEur": 144.95,
+        "unrealizedPnlEur": -9.07,
+        "unrealizedPnlPct": -5.89,
+        "fxUsdToEur": 0.8673
       },
       {
         "date": "2026-08-13",
         "costBasisEur": 154.02,
-        "marketValueEur": 167.33,
-        "unrealizedPnlEur": 13.31,
-        "unrealizedPnlPct": 8.64,
-        "fxUsdToEur": null
+        "marketValueEur": 145.06,
+        "unrealizedPnlEur": -8.96,
+        "unrealizedPnlPct": -5.82,
+        "fxUsdToEur": 0.8669
       },
       {
         "date": "2026-08-14",
         "costBasisEur": 154.02,
-        "marketValueEur": 167.81,
-        "unrealizedPnlEur": 13.79,
-        "unrealizedPnlPct": 8.95,
-        "fxUsdToEur": null
+        "marketValueEur": 145.48,
+        "unrealizedPnlEur": -8.54,
+        "unrealizedPnlPct": -5.55,
+        "fxUsdToEur": 0.8669
       },
       {
         "date": "2026-08-17",
         "costBasisEur": 154.02,
-        "marketValueEur": 166.62,
-        "unrealizedPnlEur": 12.6,
-        "unrealizedPnlPct": 8.18,
-        "fxUsdToEur": null
+        "marketValueEur": 143.85,
+        "unrealizedPnlEur": -10.17,
+        "unrealizedPnlPct": -6.6,
+        "fxUsdToEur": 0.8633
       },
       {
         "date": "2026-08-18",
         "costBasisEur": 154.02,
-        "marketValueEur": 168.36,
-        "unrealizedPnlEur": 14.34,
-        "unrealizedPnlPct": 9.31,
-        "fxUsdToEur": null
+        "marketValueEur": 145.39,
+        "unrealizedPnlEur": -8.63,
+        "unrealizedPnlPct": -5.6,
+        "fxUsdToEur": 0.8636
       },
       {
         "date": "2026-08-19",
         "costBasisEur": 154.02,
-        "marketValueEur": 170.41,
-        "unrealizedPnlEur": 16.39,
-        "unrealizedPnlPct": 10.64,
-        "fxUsdToEur": null
+        "marketValueEur": 145.98,
+        "unrealizedPnlEur": -8.04,
+        "unrealizedPnlPct": -5.22,
+        "fxUsdToEur": 0.8566
       },
       {
         "date": "2026-08-20",
         "costBasisEur": 154.02,
-        "marketValueEur": 170.9,
-        "unrealizedPnlEur": 16.88,
-        "unrealizedPnlPct": 10.96,
-        "fxUsdToEur": null
+        "marketValueEur": 146.22,
+        "unrealizedPnlEur": -7.8,
+        "unrealizedPnlPct": -5.07,
+        "fxUsdToEur": 0.8556
       },
       {
         "date": "2026-08-21",
         "costBasisEur": 154.02,
-        "marketValueEur": 173.13,
-        "unrealizedPnlEur": 19.11,
-        "unrealizedPnlPct": 12.4,
-        "fxUsdToEur": null
+        "marketValueEur": 148.12,
+        "unrealizedPnlEur": -5.9,
+        "unrealizedPnlPct": -3.83,
+        "fxUsdToEur": 0.8556
       },
       {
         "date": "2026-08-24",
         "costBasisEur": 154.02,
-        "marketValueEur": 175.05,
-        "unrealizedPnlEur": 21.03,
-        "unrealizedPnlPct": 13.66,
-        "fxUsdToEur": null
+        "marketValueEur": 150.02,
+        "unrealizedPnlEur": -4,
+        "unrealizedPnlPct": -2.59,
+        "fxUsdToEur": 0.857
       },
       {
         "date": "2026-08-25",
         "costBasisEur": 154.02,
-        "marketValueEur": 174.62,
-        "unrealizedPnlEur": 20.6,
-        "unrealizedPnlPct": 13.38,
-        "fxUsdToEur": null
+        "marketValueEur": 149.57,
+        "unrealizedPnlEur": -4.45,
+        "unrealizedPnlPct": -2.89,
+        "fxUsdToEur": 0.8566
       },
       {
         "date": "2026-08-26",
         "costBasisEur": 154.02,
-        "marketValueEur": 172.6,
-        "unrealizedPnlEur": 18.58,
-        "unrealizedPnlPct": 12.06,
-        "fxUsdToEur": null
+        "marketValueEur": 148.09,
+        "unrealizedPnlEur": -5.93,
+        "unrealizedPnlPct": -3.85,
+        "fxUsdToEur": 0.858
       },
       {
         "date": "2026-08-27",
         "costBasisEur": 154.02,
-        "marketValueEur": 171.12,
-        "unrealizedPnlEur": 17.1,
-        "unrealizedPnlPct": 11.1,
-        "fxUsdToEur": null
+        "marketValueEur": 146.8,
+        "unrealizedPnlEur": -7.22,
+        "unrealizedPnlPct": -4.69,
+        "fxUsdToEur": 0.8579
       },
       {
         "date": "2026-08-28",
         "costBasisEur": 154.02,
-        "marketValueEur": 170.99,
-        "unrealizedPnlEur": 16.97,
-        "unrealizedPnlPct": 11.02,
-        "fxUsdToEur": null
+        "marketValueEur": 146.7,
+        "unrealizedPnlEur": -7.32,
+        "unrealizedPnlPct": -4.76,
+        "fxUsdToEur": 0.8579
       },
       {
         "date": "2026-08-31",
         "costBasisEur": 154.02,
-        "marketValueEur": 169.19,
-        "unrealizedPnlEur": 15.17,
-        "unrealizedPnlPct": 9.85,
-        "fxUsdToEur": null
+        "marketValueEur": 145.63,
+        "unrealizedPnlEur": -8.39,
+        "unrealizedPnlPct": -5.45,
+        "fxUsdToEur": 0.8608
       },
       {
         "date": "2026-09-01",
         "costBasisEur": 154.02,
-        "marketValueEur": 167.55,
-        "unrealizedPnlEur": 13.53,
-        "unrealizedPnlPct": 8.79,
-        "fxUsdToEur": null
+        "marketValueEur": 144.5,
+        "unrealizedPnlEur": -9.52,
+        "unrealizedPnlPct": -6.18,
+        "fxUsdToEur": 0.8624
       },
       {
         "date": "2026-09-02",
         "costBasisEur": 154.02,
-        "marketValueEur": 168.02,
-        "unrealizedPnlEur": 14,
-        "unrealizedPnlPct": 9.09,
-        "fxUsdToEur": null
+        "marketValueEur": 145.03,
+        "unrealizedPnlEur": -8.99,
+        "unrealizedPnlPct": -5.84,
+        "fxUsdToEur": 0.8632
       },
       {
         "date": "2026-09-03",
         "costBasisEur": 154.02,
-        "marketValueEur": 170.52,
-        "unrealizedPnlEur": 16.5,
-        "unrealizedPnlPct": 10.71,
-        "fxUsdToEur": null
+        "marketValueEur": 146.64,
+        "unrealizedPnlEur": -7.38,
+        "unrealizedPnlPct": -4.79,
+        "fxUsdToEur": 0.86
       },
       {
         "date": "2026-09-04",
         "costBasisEur": 154.02,
-        "marketValueEur": 167.53,
-        "unrealizedPnlEur": 13.51,
-        "unrealizedPnlPct": 8.77,
-        "fxUsdToEur": null
+        "marketValueEur": 144.07,
+        "unrealizedPnlEur": -9.95,
+        "unrealizedPnlPct": -6.46,
+        "fxUsdToEur": 0.86
       },
       {
         "date": "2026-09-08",
         "costBasisEur": 154.02,
-        "marketValueEur": 167.74,
-        "unrealizedPnlEur": 13.72,
-        "unrealizedPnlPct": 8.91,
-        "fxUsdToEur": null
+        "marketValueEur": 144.26,
+        "unrealizedPnlEur": -9.76,
+        "unrealizedPnlPct": -6.34,
+        "fxUsdToEur": 0.86
       },
       {
         "date": "2026-09-09",
         "costBasisEur": 154.02,
-        "marketValueEur": 165.98,
-        "unrealizedPnlEur": 11.96,
-        "unrealizedPnlPct": 7.77,
-        "fxUsdToEur": null
+        "marketValueEur": 142.67,
+        "unrealizedPnlEur": -11.35,
+        "unrealizedPnlPct": -7.37,
+        "fxUsdToEur": 0.8596
       },
       {
         "date": "2026-09-10",
         "costBasisEur": 154.02,
-        "marketValueEur": 165.11,
-        "unrealizedPnlEur": 11.09,
-        "unrealizedPnlPct": 7.2,
-        "fxUsdToEur": null
+        "marketValueEur": 142.22,
+        "unrealizedPnlEur": -11.8,
+        "unrealizedPnlPct": -7.66,
+        "fxUsdToEur": 0.8613
       },
       {
         "date": "2026-09-11",
         "costBasisEur": 154.02,
-        "marketValueEur": 165.41,
-        "unrealizedPnlEur": 11.39,
-        "unrealizedPnlPct": 7.39,
-        "fxUsdToEur": null
+        "marketValueEur": 142.47,
+        "unrealizedPnlEur": -11.55,
+        "unrealizedPnlPct": -7.5,
+        "fxUsdToEur": 0.8613
       },
       {
         "date": "2026-09-14",
         "costBasisEur": 154.02,
-        "marketValueEur": 166.53,
-        "unrealizedPnlEur": 12.51,
-        "unrealizedPnlPct": 8.12,
-        "fxUsdToEur": null
+        "marketValueEur": 144.2,
+        "unrealizedPnlEur": -9.82,
+        "unrealizedPnlPct": -6.38,
+        "fxUsdToEur": 0.8659
       },
       {
         "date": "2026-09-15",
         "costBasisEur": 154.02,
-        "marketValueEur": 165,
-        "unrealizedPnlEur": 10.98,
-        "unrealizedPnlPct": 7.13,
-        "fxUsdToEur": null
+        "marketValueEur": 143.01,
+        "unrealizedPnlEur": -11.01,
+        "unrealizedPnlPct": -7.15,
+        "fxUsdToEur": 0.8667
       },
       {
         "date": "2026-09-16",
         "costBasisEur": 154.02,
-        "marketValueEur": 164.85,
-        "unrealizedPnlEur": 10.83,
-        "unrealizedPnlPct": 7.03,
-        "fxUsdToEur": null
+        "marketValueEur": 143.72,
+        "unrealizedPnlEur": -10.3,
+        "unrealizedPnlPct": -6.69,
+        "fxUsdToEur": 0.8719
       },
       {
         "date": "2026-09-17",
         "costBasisEur": 154.02,
-        "marketValueEur": 163.96,
-        "unrealizedPnlEur": 9.94,
-        "unrealizedPnlPct": 6.45,
-        "fxUsdToEur": null
+        "marketValueEur": 142.87,
+        "unrealizedPnlEur": -11.15,
+        "unrealizedPnlPct": -7.24,
+        "fxUsdToEur": 0.8714
       },
       {
         "date": "2026-09-18",
         "costBasisEur": 154.02,
-        "marketValueEur": 164,
-        "unrealizedPnlEur": 9.98,
-        "unrealizedPnlPct": 6.48,
-        "fxUsdToEur": null
+        "marketValueEur": 142.91,
+        "unrealizedPnlEur": -11.11,
+        "unrealizedPnlPct": -7.21,
+        "fxUsdToEur": 0.8714
       },
       {
         "date": "2026-09-21",
         "costBasisEur": 154.02,
-        "marketValueEur": 163.13,
-        "unrealizedPnlEur": 9.11,
-        "unrealizedPnlPct": 5.91,
-        "fxUsdToEur": null
+        "marketValueEur": 142.29,
+        "unrealizedPnlEur": -11.73,
+        "unrealizedPnlPct": -7.62,
+        "fxUsdToEur": 0.8723
       },
       {
         "date": "2026-09-22",
         "costBasisEur": 154.02,
-        "marketValueEur": 165.04,
-        "unrealizedPnlEur": 11.02,
-        "unrealizedPnlPct": 7.16,
-        "fxUsdToEur": null
+        "marketValueEur": 144.17,
+        "unrealizedPnlEur": -9.85,
+        "unrealizedPnlPct": -6.4,
+        "fxUsdToEur": 0.8735
       },
       {
         "date": "2026-09-23",
         "costBasisEur": 154.02,
-        "marketValueEur": 162.68,
-        "unrealizedPnlEur": 8.66,
-        "unrealizedPnlPct": 5.62,
-        "fxUsdToEur": null
+        "marketValueEur": 142.93,
+        "unrealizedPnlEur": -11.09,
+        "unrealizedPnlPct": -7.2,
+        "fxUsdToEur": 0.8786
       },
       {
         "date": "2026-09-24",
         "costBasisEur": 154.02,
-        "marketValueEur": 162.78,
-        "unrealizedPnlEur": 8.76,
-        "unrealizedPnlPct": 5.69,
-        "fxUsdToEur": null
+        "marketValueEur": 143.11,
+        "unrealizedPnlEur": -10.91,
+        "unrealizedPnlPct": -7.09,
+        "fxUsdToEur": 0.8791
       },
       {
         "date": "2026-09-25",
         "costBasisEur": 154.02,
-        "marketValueEur": 163.56,
-        "unrealizedPnlEur": 9.54,
-        "unrealizedPnlPct": 6.19,
-        "fxUsdToEur": null
+        "marketValueEur": 143.79,
+        "unrealizedPnlEur": -10.23,
+        "unrealizedPnlPct": -6.64,
+        "fxUsdToEur": 0.8791
       },
       {
         "date": "2026-09-28",
         "costBasisEur": 154.02,
-        "marketValueEur": 162.01,
-        "unrealizedPnlEur": 7.99,
-        "unrealizedPnlPct": 5.19,
-        "fxUsdToEur": null
+        "marketValueEur": 142.45,
+        "unrealizedPnlEur": -11.57,
+        "unrealizedPnlPct": -7.51,
+        "fxUsdToEur": 0.8793
       },
       {
         "date": "2026-09-29",
         "costBasisEur": 154.02,
-        "marketValueEur": 161.59,
-        "unrealizedPnlEur": 7.57,
-        "unrealizedPnlPct": 4.91,
-        "fxUsdToEur": null
+        "marketValueEur": 142.48,
+        "unrealizedPnlEur": -11.54,
+        "unrealizedPnlPct": -7.49,
+        "fxUsdToEur": 0.8818
       },
       {
         "date": "2026-09-30",
         "costBasisEur": 154.02,
-        "marketValueEur": 160.82,
-        "unrealizedPnlEur": 6.8,
-        "unrealizedPnlPct": 4.41,
-        "fxUsdToEur": null
+        "marketValueEur": 141.97,
+        "unrealizedPnlEur": -12.05,
+        "unrealizedPnlPct": -7.82,
+        "fxUsdToEur": 0.8828
       },
       {
         "date": "2026-10-01",
         "costBasisEur": 154.02,
-        "marketValueEur": 160.53,
-        "unrealizedPnlEur": 6.51,
-        "unrealizedPnlPct": 4.22,
-        "fxUsdToEur": null
+        "marketValueEur": 142.69,
+        "unrealizedPnlEur": -11.33,
+        "unrealizedPnlPct": -7.35,
+        "fxUsdToEur": 0.8889
       },
       {
         "date": "2026-10-02",
         "costBasisEur": 154.02,
-        "marketValueEur": 159.9,
-        "unrealizedPnlEur": 5.88,
-        "unrealizedPnlPct": 3.82,
-        "fxUsdToEur": null
+        "marketValueEur": 142.14,
+        "unrealizedPnlEur": -11.88,
+        "unrealizedPnlPct": -7.72,
+        "fxUsdToEur": 0.8889
       },
       {
         "date": "2026-10-05",
         "costBasisEur": 154.02,
-        "marketValueEur": 160.67,
-        "unrealizedPnlEur": 6.65,
-        "unrealizedPnlPct": 4.32,
-        "fxUsdToEur": null
+        "marketValueEur": 143.24,
+        "unrealizedPnlEur": -10.78,
+        "unrealizedPnlPct": -7,
+        "fxUsdToEur": 0.8915
       },
       {
         "date": "2026-10-06",
         "costBasisEur": 154.02,
-        "marketValueEur": 160.89,
-        "unrealizedPnlEur": 6.87,
-        "unrealizedPnlPct": 4.46,
-        "fxUsdToEur": null
+        "marketValueEur": 142.96,
+        "unrealizedPnlEur": -11.06,
+        "unrealizedPnlPct": -7.18,
+        "fxUsdToEur": 0.8886
       },
       {
         "date": "2026-10-07",
         "costBasisEur": 154.02,
-        "marketValueEur": 159.68,
-        "unrealizedPnlEur": 5.66,
-        "unrealizedPnlPct": 3.68,
-        "fxUsdToEur": null
+        "marketValueEur": 142.56,
+        "unrealizedPnlEur": -11.46,
+        "unrealizedPnlPct": -7.44,
+        "fxUsdToEur": 0.8928
       },
       {
         "date": "2026-10-08",
         "costBasisEur": 154.02,
-        "marketValueEur": 162.71,
-        "unrealizedPnlEur": 8.69,
-        "unrealizedPnlPct": 5.64,
-        "fxUsdToEur": null
+        "marketValueEur": 145.11,
+        "unrealizedPnlEur": -8.91,
+        "unrealizedPnlPct": -5.79,
+        "fxUsdToEur": 0.8918
       },
       {
         "date": "2026-10-09",
         "costBasisEur": 154.02,
-        "marketValueEur": 163.88,
-        "unrealizedPnlEur": 9.86,
-        "unrealizedPnlPct": 6.4,
-        "fxUsdToEur": null
+        "marketValueEur": 146.15,
+        "unrealizedPnlEur": -7.87,
+        "unrealizedPnlPct": -5.11,
+        "fxUsdToEur": 0.8918
       },
       {
         "date": "2026-10-12",
         "costBasisEur": 154.02,
-        "marketValueEur": 165.28,
-        "unrealizedPnlEur": 11.26,
-        "unrealizedPnlPct": 7.31,
-        "fxUsdToEur": null
+        "marketValueEur": 148.1,
+        "unrealizedPnlEur": -5.92,
+        "unrealizedPnlPct": -3.84,
+        "fxUsdToEur": 0.896
       },
       {
         "date": "2026-10-13",
         "costBasisEur": 154.02,
-        "marketValueEur": 165.52,
-        "unrealizedPnlEur": 11.5,
-        "unrealizedPnlPct": 7.47,
-        "fxUsdToEur": null
+        "marketValueEur": 147.73,
+        "unrealizedPnlEur": -6.29,
+        "unrealizedPnlPct": -4.09,
+        "fxUsdToEur": 0.8925
       },
       {
         "date": "2026-10-14",
         "costBasisEur": 154.02,
-        "marketValueEur": 166.92,
-        "unrealizedPnlEur": 12.9,
-        "unrealizedPnlPct": 8.37,
-        "fxUsdToEur": null
+        "marketValueEur": 149.1,
+        "unrealizedPnlEur": -4.92,
+        "unrealizedPnlPct": -3.2,
+        "fxUsdToEur": 0.8932
       },
       {
         "date": "2026-10-15",
         "costBasisEur": 154.02,
-        "marketValueEur": 169.08,
-        "unrealizedPnlEur": 15.06,
-        "unrealizedPnlPct": 9.77,
-        "fxUsdToEur": null
+        "marketValueEur": 150.78,
+        "unrealizedPnlEur": -3.24,
+        "unrealizedPnlPct": -2.1,
+        "fxUsdToEur": 0.8918
       },
       {
         "date": "2026-10-16",
         "costBasisEur": 154.02,
-        "marketValueEur": 171.93,
-        "unrealizedPnlEur": 17.91,
-        "unrealizedPnlPct": 11.63,
-        "fxUsdToEur": null
+        "marketValueEur": 153.33,
+        "unrealizedPnlEur": -0.69,
+        "unrealizedPnlPct": -0.45,
+        "fxUsdToEur": 0.8918
       },
       {
         "date": "2026-10-19",
         "costBasisEur": 154.02,
-        "marketValueEur": 171.08,
-        "unrealizedPnlEur": 17.06,
-        "unrealizedPnlPct": 11.07,
-        "fxUsdToEur": null
+        "marketValueEur": 152.53,
+        "unrealizedPnlEur": -1.49,
+        "unrealizedPnlPct": -0.97,
+        "fxUsdToEur": 0.8916
       },
       {
         "date": "2026-10-20",
         "costBasisEur": 154.02,
-        "marketValueEur": 171.73,
-        "unrealizedPnlEur": 17.71,
-        "unrealizedPnlPct": 11.5,
-        "fxUsdToEur": null
+        "marketValueEur": 152.96,
+        "unrealizedPnlEur": -1.06,
+        "unrealizedPnlPct": -0.69,
+        "fxUsdToEur": 0.8907
       },
       {
         "date": "2026-10-21",
         "costBasisEur": 154.02,
-        "marketValueEur": 169.61,
-        "unrealizedPnlEur": 15.59,
-        "unrealizedPnlPct": 10.12,
-        "fxUsdToEur": null
+        "marketValueEur": 150.97,
+        "unrealizedPnlEur": -3.05,
+        "unrealizedPnlPct": -1.98,
+        "fxUsdToEur": 0.8901
       },
       {
         "date": "2026-10-22",
         "costBasisEur": 154.02,
-        "marketValueEur": 172.59,
-        "unrealizedPnlEur": 18.57,
-        "unrealizedPnlPct": 12.05,
-        "fxUsdToEur": null
+        "marketValueEur": 153.8,
+        "unrealizedPnlEur": -0.22,
+        "unrealizedPnlPct": -0.14,
+        "fxUsdToEur": 0.8912
       },
       {
         "date": "2026-10-23",
         "costBasisEur": 154.02,
-        "marketValueEur": 168.36,
-        "unrealizedPnlEur": 14.34,
-        "unrealizedPnlPct": 9.31,
-        "fxUsdToEur": null
+        "marketValueEur": 150.03,
+        "unrealizedPnlEur": -3.99,
+        "unrealizedPnlPct": -2.59,
+        "fxUsdToEur": 0.8912
       },
       {
         "date": "2026-10-26",
         "costBasisEur": 154.02,
-        "marketValueEur": 169.43,
-        "unrealizedPnlEur": 15.41,
-        "unrealizedPnlPct": 10.01,
-        "fxUsdToEur": null
+        "marketValueEur": 151.04,
+        "unrealizedPnlEur": -2.98,
+        "unrealizedPnlPct": -1.93,
+        "fxUsdToEur": 0.8915
       },
       {
         "date": "2026-10-27",
         "costBasisEur": 154.02,
-        "marketValueEur": 168.01,
-        "unrealizedPnlEur": 13.99,
-        "unrealizedPnlPct": 9.08,
-        "fxUsdToEur": null
+        "marketValueEur": 150.36,
+        "unrealizedPnlEur": -3.66,
+        "unrealizedPnlPct": -2.38,
+        "fxUsdToEur": 0.895
       },
       {
         "date": "2026-10-28",
         "costBasisEur": 154.02,
-        "marketValueEur": 168.27,
-        "unrealizedPnlEur": 14.25,
-        "unrealizedPnlPct": 9.25,
-        "fxUsdToEur": null
+        "marketValueEur": 151.19,
+        "unrealizedPnlEur": -2.83,
+        "unrealizedPnlPct": -1.84,
+        "fxUsdToEur": 0.8985
       },
       {
         "date": "2026-10-29",
         "costBasisEur": 154.02,
-        "marketValueEur": 168.75,
-        "unrealizedPnlEur": 14.73,
-        "unrealizedPnlPct": 9.56,
-        "fxUsdToEur": null
+        "marketValueEur": 151.26,
+        "unrealizedPnlEur": -2.76,
+        "unrealizedPnlPct": -1.79,
+        "fxUsdToEur": 0.8964
       },
       {
         "date": "2026-10-30",
         "costBasisEur": 154.02,
-        "marketValueEur": 169.38,
-        "unrealizedPnlEur": 15.36,
-        "unrealizedPnlPct": 9.97,
-        "fxUsdToEur": null
+        "marketValueEur": 151.46,
+        "unrealizedPnlEur": -2.56,
+        "unrealizedPnlPct": -1.66,
+        "fxUsdToEur": 0.8942
       },
       {
         "date": "2026-11-02",
         "costBasisEur": 154.02,
-        "marketValueEur": 172.64,
-        "unrealizedPnlEur": 18.62,
-        "unrealizedPnlPct": 12.09,
-        "fxUsdToEur": null
+        "marketValueEur": 154.74,
+        "unrealizedPnlEur": 0.72,
+        "unrealizedPnlPct": 0.47,
+        "fxUsdToEur": 0.8963
       },
       {
         "date": "2026-11-03",
         "costBasisEur": 154.02,
-        "marketValueEur": 169.5,
-        "unrealizedPnlEur": 15.48,
-        "unrealizedPnlPct": 10.05,
-        "fxUsdToEur": null
+        "marketValueEur": 151.44,
+        "unrealizedPnlEur": -2.58,
+        "unrealizedPnlPct": -1.67,
+        "fxUsdToEur": 0.8935
       },
       {
         "date": "2026-11-04",
         "costBasisEur": 154.02,
-        "marketValueEur": 173.89,
-        "unrealizedPnlEur": 19.87,
-        "unrealizedPnlPct": 12.9,
-        "fxUsdToEur": null
+        "marketValueEur": 155.16,
+        "unrealizedPnlEur": 1.14,
+        "unrealizedPnlPct": 0.74,
+        "fxUsdToEur": 0.8923
       },
       {
         "date": "2026-11-05",
         "costBasisEur": 154.02,
-        "marketValueEur": 175.03,
-        "unrealizedPnlEur": 21.01,
-        "unrealizedPnlPct": 13.64,
-        "fxUsdToEur": null
+        "marketValueEur": 155.79,
+        "unrealizedPnlEur": 1.77,
+        "unrealizedPnlPct": 1.15,
+        "fxUsdToEur": 0.8901
       },
       {
         "date": "2026-11-06",
         "costBasisEur": 154.02,
-        "marketValueEur": 173.97,
-        "unrealizedPnlEur": 19.95,
-        "unrealizedPnlPct": 12.95,
-        "fxUsdToEur": null
+        "marketValueEur": 154.94,
+        "unrealizedPnlEur": 0.92,
+        "unrealizedPnlPct": 0.59,
+        "fxUsdToEur": 0.8906
       },
       {
         "date": "2026-11-09",
         "costBasisEur": 154.02,
-        "marketValueEur": 175.36,
-        "unrealizedPnlEur": 21.34,
-        "unrealizedPnlPct": 13.86,
-        "fxUsdToEur": null
+        "marketValueEur": 157.31,
+        "unrealizedPnlEur": 3.29,
+        "unrealizedPnlPct": 2.14,
+        "fxUsdToEur": 0.8971
       },
       {
         "date": "2026-11-10",
         "costBasisEur": 154.02,
-        "marketValueEur": 175.1,
-        "unrealizedPnlEur": 21.08,
-        "unrealizedPnlPct": 13.69,
-        "fxUsdToEur": null
+        "marketValueEur": 156.03,
+        "unrealizedPnlEur": 2.01,
+        "unrealizedPnlPct": 1.3,
+        "fxUsdToEur": 0.8911
       },
       {
         "date": "2026-11-11",
         "costBasisEur": 154.02,
-        "marketValueEur": 175.42,
-        "unrealizedPnlEur": 21.4,
-        "unrealizedPnlPct": 13.89,
-        "fxUsdToEur": null
+        "marketValueEur": 157.06,
+        "unrealizedPnlEur": 3.04,
+        "unrealizedPnlPct": 1.97,
+        "fxUsdToEur": 0.8953
       },
       {
         "date": "2026-11-12",
         "costBasisEur": 154.02,
-        "marketValueEur": 173.57,
-        "unrealizedPnlEur": 19.55,
-        "unrealizedPnlPct": 12.7,
-        "fxUsdToEur": null
+        "marketValueEur": 156.44,
+        "unrealizedPnlEur": 2.42,
+        "unrealizedPnlPct": 1.57,
+        "fxUsdToEur": 0.9013
       },
       {
         "date": "2026-11-13",
         "costBasisEur": 154.02,
-        "marketValueEur": 175.74,
-        "unrealizedPnlEur": 21.72,
-        "unrealizedPnlPct": 14.1,
-        "fxUsdToEur": null
+        "marketValueEur": 159.04,
+        "unrealizedPnlEur": 5.02,
+        "unrealizedPnlPct": 3.26,
+        "fxUsdToEur": 0.905
       },
       {
         "date": "2026-11-16",
         "costBasisEur": 154.02,
-        "marketValueEur": 175.86,
-        "unrealizedPnlEur": 21.84,
-        "unrealizedPnlPct": 14.18,
-        "fxUsdToEur": null
+        "marketValueEur": 159.51,
+        "unrealizedPnlEur": 5.49,
+        "unrealizedPnlPct": 3.57,
+        "fxUsdToEur": 0.907
       },
       {
         "date": "2026-11-17",
         "costBasisEur": 154.02,
-        "marketValueEur": 175.09,
-        "unrealizedPnlEur": 21.07,
-        "unrealizedPnlPct": 13.68,
-        "fxUsdToEur": null
+        "marketValueEur": 159.2,
+        "unrealizedPnlEur": 5.18,
+        "unrealizedPnlPct": 3.36,
+        "fxUsdToEur": 0.9092
       },
       {
         "date": "2026-11-18",
         "costBasisEur": 154.02,
-        "marketValueEur": 173.46,
-        "unrealizedPnlEur": 19.44,
-        "unrealizedPnlPct": 12.62,
-        "fxUsdToEur": null
+        "marketValueEur": 157.79,
+        "unrealizedPnlEur": 3.77,
+        "unrealizedPnlPct": 2.45,
+        "fxUsdToEur": 0.9097
       },
       {
         "date": "2026-11-19",
-        "costBasisEur": 154.02,
-        "marketValueEur": 170.05,
-        "unrealizedPnlEur": 16.03,
-        "unrealizedPnlPct": 10.41,
-        "fxUsdToEur": null
+        "costBasisEur": 405.65,
+        "marketValueEur": 395.63,
+        "unrealizedPnlEur": -10.02,
+        "unrealizedPnlPct": -2.47,
+        "fxUsdToEur": 0.9114
       },
       {
         "date": "2026-11-20",
-        "costBasisEur": 154.02,
-        "marketValueEur": 168.46,
-        "unrealizedPnlEur": 14.44,
-        "unrealizedPnlPct": 9.37,
-        "fxUsdToEur": null
+        "costBasisEur": 405.65,
+        "marketValueEur": 373.79,
+        "unrealizedPnlEur": -31.86,
+        "unrealizedPnlPct": -7.85,
+        "fxUsdToEur": 0.9116
       },
       {
         "date": "2026-11-23",
-        "costBasisEur": 154.02,
-        "marketValueEur": 169.18,
-        "unrealizedPnlEur": 15.16,
-        "unrealizedPnlPct": 9.84,
-        "fxUsdToEur": null
+        "costBasisEur": 405.65,
+        "marketValueEur": 371.25,
+        "unrealizedPnlEur": -34.4,
+        "unrealizedPnlPct": -8.48,
+        "fxUsdToEur": 0.9115
       },
       {
         "date": "2026-11-24",
-        "costBasisEur": 154.02,
-        "marketValueEur": 170.35,
-        "unrealizedPnlEur": 16.33,
-        "unrealizedPnlPct": 10.6,
-        "fxUsdToEur": null
+        "costBasisEur": 405.65,
+        "marketValueEur": 360.2,
+        "unrealizedPnlEur": -45.45,
+        "unrealizedPnlPct": -11.2,
+        "fxUsdToEur": 0.9167
       },
       {
         "date": "2026-11-25",
-        "costBasisEur": 154.02,
-        "marketValueEur": 170.38,
-        "unrealizedPnlEur": 16.36,
-        "unrealizedPnlPct": 10.62,
-        "fxUsdToEur": null
+        "costBasisEur": 405.65,
+        "marketValueEur": 360.64,
+        "unrealizedPnlEur": -45.01,
+        "unrealizedPnlPct": -11.1,
+        "fxUsdToEur": 0.9122
       },
       {
         "date": "2026-11-27",
-        "costBasisEur": 154.02,
-        "marketValueEur": 171.42,
-        "unrealizedPnlEur": 17.4,
-        "unrealizedPnlPct": 11.3,
-        "fxUsdToEur": null
+        "costBasisEur": 405.65,
+        "marketValueEur": 383.77,
+        "unrealizedPnlEur": -21.88,
+        "unrealizedPnlPct": -5.39,
+        "fxUsdToEur": 0.9114
       },
       {
         "date": "2026-11-30",
-        "costBasisEur": 154.02,
-        "marketValueEur": 169.85,
-        "unrealizedPnlEur": 15.83,
-        "unrealizedPnlPct": 10.28,
-        "fxUsdToEur": null
+        "costBasisEur": 405.65,
+        "marketValueEur": 419.9,
+        "unrealizedPnlEur": 14.25,
+        "unrealizedPnlPct": 3.51,
+        "fxUsdToEur": 0.9146
       },
       {
         "date": "2026-12-01",
-        "costBasisEur": 154.02,
-        "marketValueEur": 167.73,
-        "unrealizedPnlEur": 13.71,
-        "unrealizedPnlPct": 8.9,
-        "fxUsdToEur": null
+        "costBasisEur": 405.65,
+        "marketValueEur": 430.66,
+        "unrealizedPnlEur": 25.01,
+        "unrealizedPnlPct": 6.16,
+        "fxUsdToEur": 0.9189
       },
       {
         "date": "2026-12-02",
-        "costBasisEur": 154.02,
-        "marketValueEur": 170.02,
-        "unrealizedPnlEur": 16,
-        "unrealizedPnlPct": 10.39,
-        "fxUsdToEur": null
+        "costBasisEur": 405.65,
+        "marketValueEur": 436.3,
+        "unrealizedPnlEur": 30.65,
+        "unrealizedPnlPct": 7.56,
+        "fxUsdToEur": 0.9209
       },
       {
         "date": "2026-12-03",
-        "costBasisEur": 154.02,
-        "marketValueEur": 171.48,
-        "unrealizedPnlEur": 17.46,
-        "unrealizedPnlPct": 11.34,
-        "fxUsdToEur": null
+        "costBasisEur": 405.65,
+        "marketValueEur": 463.35,
+        "unrealizedPnlEur": 57.7,
+        "unrealizedPnlPct": 14.22,
+        "fxUsdToEur": 0.9243
       }
     ]
   }
