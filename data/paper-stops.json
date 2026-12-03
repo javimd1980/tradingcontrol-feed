@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T22:41:19.901Z",
+  "updatedAt": "2026-12-03T23:26:27.611Z",
   "asOfDate": "2026-12-03",
   "connection": {
     "broker": "Alpaca Paper",
@@ -7,10 +7,10 @@
     "status": "connected"
   },
   "account": {
-    "equity": 100685.23,
+    "equity": 100636.89,
     "lastEquity": 100874.43385369,
     "cash": 10280.79,
-    "buyingPower": 110966.02,
+    "buyingPower": 110917.68,
     "initialEquity": 100000
   },
   "positions": [
@@ -18,40 +18,40 @@
       "symbol": "AAPL",
       "qty": 65.521258,
       "avgEntryPrice": 349.38,
-      "currentPrice": 346.7,
-      "marketValue": 22716.220149,
-      "unrealizedPl": -175.596971,
-      "unrealizedPlPct": -0.767,
+      "currentPrice": 346.5288,
+      "marketValue": 22705.002909,
+      "unrealizedPl": -186.814211,
+      "unrealizedPlPct": -0.8160000000000001,
       "stopPrice": 334.7591483760682
     },
     {
       "symbol": "COST",
       "qty": 20.373791,
       "avgEntryPrice": 1092.02055,
-      "currentPrice": 1094.9,
-      "marketValue": 22307.263766,
-      "unrealizedPl": 58.665313,
-      "unrealizedPlPct": 0.264,
+      "currentPrice": 1094.5,
+      "marketValue": 22299.11425,
+      "unrealizedPl": 50.515797,
+      "unrealizedPlPct": 0.22699999999999998,
       "stopPrice": 1055.8822442483138
     },
     {
       "symbol": "PG",
       "qty": 132.69639,
       "avgEntryPrice": 168.2,
-      "currentPrice": 175,
-      "marketValue": 23221.86825,
-      "unrealizedPl": 902.335452,
-      "unrealizedPlPct": 4.043,
-      "stopPrice": 166.87004400405183
+      "currentPrice": 175.0862,
+      "marketValue": 23233.306679,
+      "unrealizedPl": 913.773881,
+      "unrealizedPlPct": 4.093999999999999,
+      "stopPrice": 166.95624400405183
     },
     {
       "symbol": "WMT",
       "qty": 175.726335,
       "avgEntryPrice": 126.67,
-      "currentPrice": 126.1,
-      "marketValue": 22159.090844,
-      "unrealizedPl": -100.16401,
-      "unrealizedPlPct": -0.44999999999999996,
+      "currentPrice": 125.87,
+      "marketValue": 22118.673786,
+      "unrealizedPl": -140.581068,
+      "unrealizedPlPct": -0.632,
       "stopPrice": 121.16167062015887
     }
   ],
@@ -114,7 +114,7 @@
       "date": "2026-12-03",
       "symbol": "PG",
       "action": "Stop ATR activo",
-      "reason": "Stop calculado en 166.87"
+      "reason": "Stop calculado en 166.96"
     },
     {
       "date": "2026-12-03",
@@ -127,155 +127,36 @@
     "source": "Revolut (manual / sin API)",
     "currency": "EUR",
     "asOfDate": "2026-12-03",
-    "fxUsdToEur": 0.9243,
+    "fxUsdToEur": 0.9242,
     "summary": {
-      "positionsCount": 4,
-      "costBasisTotal": 410.15,
-      "marketValueTotal": 501.3,
-      "unrealizedPnl": 91.15,
-      "unrealizedPnlPct": 22.22,
-      "warningsCount": 1
+      "positionsCount": 0,
+      "costBasisTotal": 0,
+      "marketValueTotal": 0,
+      "unrealizedPnl": 0,
+      "unrealizedPnlPct": 0,
+      "warningsCount": 5
     },
-    "positions": [
-      {
-        "id": "ant-1",
-        "symbol": "ANT",
-        "name": "Anthropic",
-        "entryDate": "2026-11-19",
-        "qty": 2.71718943,
-        "avgEntryPrice": 92.6067,
-        "lastPrice": 121.04,
-        "atr14": null,
-        "initialStopPrice": 92.6067,
-        "trailingStopPrice": 121.04,
-        "activeStopPrice": 121.04,
-        "stopStatus": "triggered",
-        "costBasis": 251.63,
-        "marketValue": 328.89,
-        "unrealizedPnl": 77.26,
-        "unrealizedPnlPct": 30.7,
-        "warning": "Velas insuficientes para ATR14; se muestra la posición sin stops ATR.",
-        "purchases": [
-          {
-            "date": "2026-11-19",
-            "qty": 1,
-            "costEur": 84.1
-          },
-          {
-            "date": "2026-11-19",
-            "qty": 1.71718943,
-            "costEur": 167.53
-          }
-        ]
-      },
-      {
-        "id": "ko-1",
-        "symbol": "KO",
-        "name": "The Coca-Cola Company",
-        "entryDate": "2026-01-21",
-        "qty": 0.72337068,
-        "avgEntryPrice": 75.162,
-        "lastPrice": 94.85,
-        "atr14": 1.8677,
-        "initialStopPrice": 71.4265,
-        "trailingStopPrice": 94.8106,
-        "activeStopPrice": 94.8106,
-        "stopStatus": "active",
-        "costBasis": 54.37,
-        "marketValue": 68.61,
-        "unrealizedPnl": 14.24,
-        "unrealizedPnlPct": 26.19,
-        "warning": null,
-        "purchases": [
-          {
-            "date": "2026-01-21",
-            "qty": 0.4957815,
-            "costEur": 34.67
-          },
-          {
-            "date": "2026-05-28",
-            "qty": 0.22758918,
-            "costEur": 19.7
-          }
-        ]
-      },
-      {
-        "id": "ccep-1",
-        "symbol": "CCEP",
-        "name": "Coca-Cola Europacific Partners",
-        "entryDate": "2026-01-21",
-        "qty": 0.51611516,
-        "avgEntryPrice": 96.1801,
-        "lastPrice": 121,
-        "atr14": 2.7774,
-        "initialStopPrice": 90.6252,
-        "trailingStopPrice": 114.0564,
-        "activeStopPrice": 114.0564,
-        "stopStatus": "active",
-        "costBasis": 49.64,
-        "marketValue": 62.45,
-        "unrealizedPnl": 12.81,
-        "unrealizedPnlPct": 25.81,
-        "warning": null,
-        "purchases": [
-          {
-            "date": "2026-01-21",
-            "qty": 0.31813666,
-            "costEur": 29.99
-          },
-          {
-            "date": "2026-01-21",
-            "qty": 0.03841484,
-            "costEur": 4.65
-          },
-          {
-            "date": "2026-05-28",
-            "qty": 0.15956366,
-            "costEur": 15
-          }
-        ]
-      },
-      {
-        "id": "gold-1",
-        "symbol": "GC=F",
-        "name": "Oro (XAU)",
-        "entryDate": "2026-01-26",
-        "qty": 0.011,
-        "avgEntryPrice": 4955.54,
-        "lastPrice": 3758.8,
-        "atr14": 113.8622,
-        "initialStopPrice": 4727.8156,
-        "trailingStopPrice": 4670.8845,
-        "activeStopPrice": 4727.8156,
-        "stopStatus": "triggered",
-        "costBasis": 54.51,
-        "marketValue": 41.35,
-        "unrealizedPnl": -13.16,
-        "unrealizedPnlPct": -24.15,
-        "warning": null,
-        "purchases": [
-          {
-            "date": "2026-01-26",
-            "qty": 0.0066,
-            "costEur": 30.01
-          },
-          {
-            "date": "2026-02-04",
-            "qty": 0.0021,
-            "costEur": 10
-          },
-          {
-            "date": "2026-05-27",
-            "qty": 0.0023,
-            "costEur": 10
-          }
-        ]
-      }
-    ],
+    "positions": [],
     "errors": [
       {
         "symbol": "ANT",
         "error": "Velas insuficientes para ATR14; se muestra la posición sin stops ATR."
+      },
+      {
+        "symbol": "ANT",
+        "error": "Cannot access 'latestUsdToEur' before initialization"
+      },
+      {
+        "symbol": "KO",
+        "error": "Cannot access 'latestUsdToEur' before initialization"
+      },
+      {
+        "symbol": "CCEP",
+        "error": "Cannot access 'latestUsdToEur' before initialization"
+      },
+      {
+        "symbol": "GC=F",
+        "error": "Cannot access 'latestUsdToEur' before initialization"
       }
     ],
     "equityCurve": [
@@ -285,7 +166,7 @@
         "marketValueEur": 0,
         "unrealizedPnlEur": -69.31,
         "unrealizedPnlPct": -100,
-        "fxUsdToEur": 0.9243
+        "fxUsdToEur": 0.9242
       },
       {
         "date": "2026-01-26",
@@ -293,7 +174,7 @@
         "marketValueEur": 0,
         "unrealizedPnlEur": -99.32,
         "unrealizedPnlPct": -100,
-        "fxUsdToEur": 0.9243
+        "fxUsdToEur": 0.9242
       },
       {
         "date": "2026-02-04",
@@ -301,7 +182,7 @@
         "marketValueEur": 0,
         "unrealizedPnlEur": -109.32,
         "unrealizedPnlPct": -100,
-        "fxUsdToEur": 0.9243
+        "fxUsdToEur": 0.9242
       },
       {
         "date": "2026-05-27",
@@ -309,7 +190,7 @@
         "marketValueEur": 0,
         "unrealizedPnlEur": -119.32,
         "unrealizedPnlPct": -100,
-        "fxUsdToEur": 0.9243
+        "fxUsdToEur": 0.9242
       },
       {
         "date": "2026-05-28",
@@ -317,7 +198,7 @@
         "marketValueEur": 0,
         "unrealizedPnlEur": -154.02,
         "unrealizedPnlPct": -100,
-        "fxUsdToEur": 0.9243
+        "fxUsdToEur": 0.9242
       },
       {
         "date": "2026-06-08",
@@ -1314,10 +1195,10 @@
       {
         "date": "2026-12-03",
         "costBasisEur": 405.65,
-        "marketValueEur": 463.35,
-        "unrealizedPnlEur": 57.7,
-        "unrealizedPnlPct": 14.22,
-        "fxUsdToEur": 0.9243
+        "marketValueEur": 463.24,
+        "unrealizedPnlEur": 57.59,
+        "unrealizedPnlPct": 14.2,
+        "fxUsdToEur": 0.9242
       }
     ]
   }
