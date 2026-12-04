@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T23:52:45.090Z",
+  "updatedAt": "2026-12-04T00:04:11.862Z",
   "asOfDate": "2026-12-03",
   "connection": {
     "broker": "Alpaca Paper",
@@ -7,10 +7,10 @@
     "status": "connected"
   },
   "account": {
-    "equity": 100615.59,
+    "equity": 100620.18,
     "lastEquity": 100874.43385369,
     "cash": 10280.79,
-    "buyingPower": 110896.38,
+    "buyingPower": 110900.97,
     "initialEquity": 100000
   },
   "positions": [
@@ -18,11 +18,11 @@
       "symbol": "AAPL",
       "qty": 65.521258,
       "avgEntryPrice": 349.38,
-      "currentPrice": 346.23,
-      "marketValue": 22685.425157,
-      "unrealizedPl": -206.391963,
-      "unrealizedPlPct": -0.902,
-      "stopPrice": 334.7591483760682
+      "currentPrice": 346.3,
+      "marketValue": 22690.011645,
+      "unrealizedPl": -201.805475,
+      "unrealizedPlPct": -0.882,
+      "stopPrice": 334.759258846862
     },
     {
       "symbol": "COST",
@@ -32,7 +32,7 @@
       "marketValue": 22288.927354,
       "unrealizedPl": 40.328901,
       "unrealizedPlPct": 0.181,
-      "stopPrice": 1055.8822442483138
+      "stopPrice": 1055.8814325650499
     },
     {
       "symbol": "PG",
@@ -42,7 +42,7 @@
       "marketValue": 23241.772709,
       "unrealizedPl": 922.239911,
       "unrealizedPlPct": 4.132000000000001,
-      "stopPrice": 167.02004400405184
+      "stopPrice": 167.02020153218623
     },
     {
       "symbol": "WMT",
@@ -52,7 +52,7 @@
       "marketValue": 22118.673786,
       "unrealizedPl": -140.581068,
       "unrealizedPlPct": -0.632,
-      "stopPrice": 121.16167062015887
+      "stopPrice": 121.16152198510214
     }
   ],
   "orders": [
@@ -127,13 +127,13 @@
     "source": "Revolut (manual / sin API)",
     "currency": "EUR",
     "asOfDate": "2026-12-03",
-    "fxUsdToEur": 0.9244,
+    "fxUsdToEur": 0.9245,
     "summary": {
       "positionsCount": 1,
       "costBasisTotal": 54.51,
-      "marketValueTotal": 38.15,
-      "unrealizedPnl": -16.36,
-      "unrealizedPnlPct": -30.02,
+      "marketValueTotal": 38.2,
+      "unrealizedPnl": -16.31,
+      "unrealizedPnlPct": -29.92,
       "warningsCount": 4
     },
     "positions": [
@@ -144,16 +144,16 @@
         "entryDate": "2026-01-26",
         "qty": 0.011,
         "avgEntryPrice": 4955.54,
-        "lastPrice": 3751.7,
+        "lastPrice": 3756.6001,
         "atr14": 109.7908,
         "initialStopPrice": 4735.9585,
         "trailingStopPrice": 4681.0631,
         "activeStopPrice": 4735.9585,
         "stopStatus": "triggered",
         "costBasis": 54.51,
-        "marketValue": 38.1488,
-        "unrealizedPnl": -16.3622,
-        "unrealizedPnlPct": -30.02,
+        "marketValue": 38.2027,
+        "unrealizedPnl": -16.3082,
+        "unrealizedPnlPct": -29.92,
         "warning": null,
         "purchases": [
           {
@@ -199,7 +199,7 @@
         "marketValueEur": 0,
         "unrealizedPnlEur": -69.31,
         "unrealizedPnlPct": -100,
-        "fxUsdToEur": 0.9244
+        "fxUsdToEur": 0.9245
       },
       {
         "date": "2026-01-26",
@@ -207,7 +207,7 @@
         "marketValueEur": 0,
         "unrealizedPnlEur": -99.32,
         "unrealizedPnlPct": -100,
-        "fxUsdToEur": 0.9244
+        "fxUsdToEur": 0.9245
       },
       {
         "date": "2026-02-04",
@@ -215,7 +215,7 @@
         "marketValueEur": 0,
         "unrealizedPnlEur": -109.32,
         "unrealizedPnlPct": -100,
-        "fxUsdToEur": 0.9244
+        "fxUsdToEur": 0.9245
       },
       {
         "date": "2026-05-27",
@@ -223,7 +223,7 @@
         "marketValueEur": 0,
         "unrealizedPnlEur": -119.32,
         "unrealizedPnlPct": -100,
-        "fxUsdToEur": 0.9244
+        "fxUsdToEur": 0.9245
       },
       {
         "date": "2026-05-28",
@@ -231,7 +231,7 @@
         "marketValueEur": 0,
         "unrealizedPnlEur": -154.02,
         "unrealizedPnlPct": -100,
-        "fxUsdToEur": 0.9244
+        "fxUsdToEur": 0.9245
       },
       {
         "date": "2026-06-08",
@@ -1228,10 +1228,10 @@
       {
         "date": "2026-12-03",
         "costBasisEur": 405.65,
-        "marketValueEur": 463.33,
-        "unrealizedPnlEur": 57.68,
-        "unrealizedPnlPct": 14.22,
-        "fxUsdToEur": 0.9244
+        "marketValueEur": 462.25,
+        "unrealizedPnlEur": 56.6,
+        "unrealizedPnlPct": 13.95,
+        "fxUsdToEur": 0.9222
       }
     ]
   }
