@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T00:04:11.862Z",
+  "updatedAt": "2026-12-04T00:11:28.991Z",
   "asOfDate": "2026-12-03",
   "connection": {
     "broker": "Alpaca Paper",
@@ -7,10 +7,10 @@
     "status": "connected"
   },
   "account": {
-    "equity": 100620.18,
+    "equity": 100577.32,
     "lastEquity": 100874.43385369,
     "cash": 10280.79,
-    "buyingPower": 110900.97,
+    "buyingPower": 110858.11,
     "initialEquity": 100000
   },
   "positions": [
@@ -18,10 +18,10 @@
       "symbol": "AAPL",
       "qty": 65.521258,
       "avgEntryPrice": 349.38,
-      "currentPrice": 346.3,
-      "marketValue": 22690.011645,
-      "unrealizedPl": -201.805475,
-      "unrealizedPlPct": -0.882,
+      "currentPrice": 345.97,
+      "marketValue": 22668.38963,
+      "unrealizedPl": -223.42749,
+      "unrealizedPlPct": -0.976,
       "stopPrice": 334.759258846862
     },
     {
@@ -38,11 +38,11 @@
       "symbol": "PG",
       "qty": 132.69639,
       "avgEntryPrice": 168.2,
-      "currentPrice": 175.15,
-      "marketValue": 23241.772709,
-      "unrealizedPl": 922.239911,
-      "unrealizedPlPct": 4.132000000000001,
-      "stopPrice": 167.02020153218623
+      "currentPrice": 174.99,
+      "marketValue": 23220.541286,
+      "unrealizedPl": 901.008488,
+      "unrealizedPlPct": 4.037,
+      "stopPrice": 166.86020153218624
     },
     {
       "symbol": "WMT",
@@ -114,7 +114,7 @@
       "date": "2026-12-03",
       "symbol": "PG",
       "action": "Stop ATR activo",
-      "reason": "Stop calculado en 167.02"
+      "reason": "Stop calculado en 166.86"
     },
     {
       "date": "2026-12-03",
@@ -126,17 +126,115 @@
   "spainSimulation": {
     "source": "Revolut (manual / sin API)",
     "currency": "EUR",
-    "asOfDate": "2026-12-03",
+    "asOfDate": "2026-12-04",
     "fxUsdToEur": 0.9245,
     "summary": {
-      "positionsCount": 1,
-      "costBasisTotal": 54.51,
-      "marketValueTotal": 38.2,
-      "unrealizedPnl": -16.31,
-      "unrealizedPnlPct": -29.92,
-      "warningsCount": 4
+      "positionsCount": 4,
+      "costBasisTotal": 383.3,
+      "marketValueTotal": 463.42,
+      "unrealizedPnl": 80.12,
+      "unrealizedPnlPct": 20.9,
+      "warningsCount": 1
     },
     "positions": [
+      {
+        "id": "ant-1",
+        "symbol": "ANT",
+        "name": "Anthropic",
+        "entryDate": "2026-11-19",
+        "qty": 2.71718943,
+        "avgEntryPrice": 92.6067,
+        "lastPrice": 121.04,
+        "atr14": null,
+        "initialStopPrice": 92.6067,
+        "trailingStopPrice": 121.04,
+        "activeStopPrice": 121.04,
+        "stopStatus": "triggered",
+        "costBasis": 232.63,
+        "marketValue": 304.0575,
+        "unrealizedPnl": 71.4256,
+        "unrealizedPnlPct": 30.7,
+        "warning": "Velas insuficientes para ATR14; se muestra la posición sin stops ATR.",
+        "purchases": [
+          {
+            "date": "2026-11-19",
+            "qty": 1,
+            "costEur": 84.1
+          },
+          {
+            "date": "2026-11-19",
+            "qty": 1.71718943,
+            "costEur": 167.53
+          }
+        ]
+      },
+      {
+        "id": "ko-1",
+        "symbol": "KO",
+        "name": "The Coca-Cola Company",
+        "entryDate": "2026-01-21",
+        "qty": 0.72337068,
+        "avgEntryPrice": 75.162,
+        "lastPrice": 94.85,
+        "atr14": 1.8677,
+        "initialStopPrice": 71.4265,
+        "trailingStopPrice": 94.8106,
+        "activeStopPrice": 94.8106,
+        "stopStatus": "active",
+        "costBasis": 50.27,
+        "marketValue": 63.4315,
+        "unrealizedPnl": 13.1665,
+        "unrealizedPnlPct": 26.19,
+        "warning": null,
+        "purchases": [
+          {
+            "date": "2026-01-21",
+            "qty": 0.4957815,
+            "costEur": 34.67
+          },
+          {
+            "date": "2026-05-28",
+            "qty": 0.22758918,
+            "costEur": 19.7
+          }
+        ]
+      },
+      {
+        "id": "ccep-1",
+        "symbol": "CCEP",
+        "name": "Coca-Cola Europacific Partners",
+        "entryDate": "2026-01-21",
+        "qty": 0.51611516,
+        "avgEntryPrice": 96.1801,
+        "lastPrice": 121,
+        "atr14": 2.7774,
+        "initialStopPrice": 90.6252,
+        "trailingStopPrice": 114.0564,
+        "activeStopPrice": 114.0564,
+        "stopStatus": "active",
+        "costBasis": 45.89,
+        "marketValue": 57.735,
+        "unrealizedPnl": 11.8428,
+        "unrealizedPnlPct": 25.81,
+        "warning": null,
+        "purchases": [
+          {
+            "date": "2026-01-21",
+            "qty": 0.31813666,
+            "costEur": 29.99
+          },
+          {
+            "date": "2026-01-21",
+            "qty": 0.03841484,
+            "costEur": 4.65
+          },
+          {
+            "date": "2026-05-28",
+            "qty": 0.15956366,
+            "costEur": 15
+          }
+        ]
+      },
       {
         "id": "gold-1",
         "symbol": "GC=F",
@@ -144,16 +242,16 @@
         "entryDate": "2026-01-26",
         "qty": 0.011,
         "avgEntryPrice": 4955.54,
-        "lastPrice": 3756.6001,
+        "lastPrice": 3755.8,
         "atr14": 109.7908,
         "initialStopPrice": 4735.9585,
         "trailingStopPrice": 4681.0631,
         "activeStopPrice": 4735.9585,
         "stopStatus": "triggered",
         "costBasis": 54.51,
-        "marketValue": 38.2027,
-        "unrealizedPnl": -16.3082,
-        "unrealizedPnlPct": -29.92,
+        "marketValue": 38.1946,
+        "unrealizedPnl": -16.3163,
+        "unrealizedPnlPct": -29.93,
         "warning": null,
         "purchases": [
           {
@@ -178,18 +276,6 @@
       {
         "symbol": "ANT",
         "error": "Velas insuficientes para ATR14; se muestra la posición sin stops ATR."
-      },
-      {
-        "symbol": "ANT",
-        "error": "Cannot access 'fxFactor' before initialization"
-      },
-      {
-        "symbol": "KO",
-        "error": "Cannot access 'fxFactor' before initialization"
-      },
-      {
-        "symbol": "CCEP",
-        "error": "Cannot access 'fxFactor' before initialization"
       }
     ],
     "equityCurve": [
@@ -1228,10 +1314,18 @@
       {
         "date": "2026-12-03",
         "costBasisEur": 405.65,
-        "marketValueEur": 462.25,
-        "unrealizedPnlEur": 56.6,
-        "unrealizedPnlPct": 13.95,
+        "marketValueEur": 461.47,
+        "unrealizedPnlEur": 55.82,
+        "unrealizedPnlPct": 13.76,
         "fxUsdToEur": 0.9222
+      },
+      {
+        "date": "2026-12-04",
+        "costBasisEur": 405.65,
+        "marketValueEur": 463.42,
+        "unrealizedPnlEur": 57.77,
+        "unrealizedPnlPct": 14.24,
+        "fxUsdToEur": 0.9245
       }
     ]
   }
