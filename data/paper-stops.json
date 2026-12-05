@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T01:49:48.008Z",
+  "updatedAt": "2026-12-05T02:05:02.871Z",
   "asOfDate": "2026-12-04",
   "connection": {
     "broker": "Alpaca Paper",
@@ -7,10 +7,10 @@
     "status": "connected"
   },
   "account": {
-    "equity": 101230.02,
+    "equity": 101227.14,
     "lastEquity": 100711.75663986,
-    "cash": 10280.79,
-    "buyingPower": 111510.81,
+    "cash": 9780.79,
+    "buyingPower": 110510.81,
     "initialEquity": 100000
   },
   "positions": [
@@ -25,6 +25,16 @@
       "stopPrice": 334.8607403578004
     },
     {
+      "symbol": "BTCUSD",
+      "qty": 0.005710421,
+      "avgEntryPrice": 43713.89,
+      "currentPrice": 43432.6,
+      "marketValue": 248.018431,
+      "unrealizedPl": -1.606284,
+      "unrealizedPlPct": -0.643,
+      "stopPrice": 40216.7788
+    },
+    {
       "symbol": "COST",
       "qty": 20.373791,
       "avgEntryPrice": 1092.02055,
@@ -35,6 +45,16 @@
       "stopPrice": 1055.168512381832
     },
     {
+      "symbol": "ETHUSD",
+      "qty": 0.109577387,
+      "avgEntryPrice": 1366.84,
+      "currentPrice": 1369,
+      "marketValue": 150.011443,
+      "unrealizedPl": 0.236687,
+      "unrealizedPlPct": 0.158,
+      "stopPrice": 1257.4928
+    },
+    {
       "symbol": "PG",
       "qty": 132.69639,
       "avgEntryPrice": 168.2,
@@ -43,6 +63,16 @@
       "unrealizedPl": 1151.804665,
       "unrealizedPlPct": 5.1610000000000005,
       "stopPrice": 168.6805442798872
+    },
+    {
+      "symbol": "SOLUSD",
+      "qty": 1.80658605,
+      "avgEntryPrice": 55.27,
+      "currentPrice": 54.8477,
+      "marketValue": 99.08709,
+      "unrealizedPl": -0.762921,
+      "unrealizedPlPct": -0.764,
+      "stopPrice": 50.848400000000005
     },
     {
       "symbol": "WMT",
@@ -56,6 +86,36 @@
     }
   ],
   "orders": [
+    {
+      "id": "c0054caf-4b3f-4a3b-9c98-1caf54ba6ee8",
+      "symbol": "SOL/USD",
+      "side": "buy",
+      "type": "limit",
+      "qty": 1.8093,
+      "filledAvgPrice": 55.27,
+      "status": "filled",
+      "submittedAt": "2026-12-05T01:49:48.003591Z"
+    },
+    {
+      "id": "61674adb-c5a5-4a3f-827c-629b69ec2c99",
+      "symbol": "ETH/USD",
+      "side": "buy",
+      "type": "limit",
+      "qty": 0.109742,
+      "filledAvgPrice": 1366.84,
+      "status": "filled",
+      "submittedAt": "2026-12-05T01:49:47.991036Z"
+    },
+    {
+      "id": "c8cc38e2-7e18-47ee-a7a5-ad7120db101e",
+      "symbol": "BTC/USD",
+      "side": "buy",
+      "type": "limit",
+      "qty": 0.005719,
+      "filledAvgPrice": 43713.89,
+      "status": "filled",
+      "submittedAt": "2026-12-05T01:49:47.97825Z"
+    },
     {
       "id": "1762be6c-8d6c-43a3-9c45-923239225b03",
       "symbol": "AAPL",
@@ -106,15 +166,33 @@
     },
     {
       "date": "2026-12-04",
+      "symbol": "BTCUSD",
+      "action": "Stop ATR activo",
+      "reason": "Stop calculado en 40216.78"
+    },
+    {
+      "date": "2026-12-04",
       "symbol": "COST",
       "action": "Stop ATR activo",
       "reason": "Stop calculado en 1055.17"
     },
     {
       "date": "2026-12-04",
+      "symbol": "ETHUSD",
+      "action": "Stop ATR activo",
+      "reason": "Stop calculado en 1257.49"
+    },
+    {
+      "date": "2026-12-04",
       "symbol": "PG",
       "action": "Stop ATR activo",
       "reason": "Stop calculado en 168.68"
+    },
+    {
+      "date": "2026-12-04",
+      "symbol": "SOLUSD",
+      "action": "Stop ATR activo",
+      "reason": "Stop calculado en 50.85"
     },
     {
       "date": "2026-12-04",
@@ -1331,52 +1409,52 @@
   },
   "cryptoSimulation": {
     "enabled": true,
-    "updatedAt": "2026-12-05T01:49:48.008Z",
+    "updatedAt": "2026-12-05T02:05:02.871Z",
     "positions": [
       {
         "symbol": "BTC/USD",
         "normalizedSymbol": "BTCUSD",
-        "qty": 0,
-        "avgEntryPrice": 0,
-        "currentPrice": 43801.49,
-        "marketValue": 0,
-        "costBasis": 0,
-        "unrealizedPnl": 0,
-        "unrealizedPnlPct": 0,
-        "atr14": 3716.179624560215,
-        "calculatedStopPrice": null,
-        "activeStopOrderId": null,
-        "actionTaken": "placed_buy_limit_0.005719@43713.89"
+        "qty": 0.005710421,
+        "avgEntryPrice": 43713.89,
+        "currentPrice": 43442.385,
+        "marketValue": 248.018431,
+        "costBasis": 249.624715,
+        "unrealizedPnl": -1.606284,
+        "unrealizedPnlPct": -0.643,
+        "atr14": 3739.9964102745002,
+        "calculatedStopPrice": 51844.85,
+        "activeStopOrderId": "b77f4667-d3a7-4a78-b067-e30e5513f709",
+        "actionTaken": "placed_stop_limit_51844.85"
       },
       {
         "symbol": "ETH/USD",
         "normalizedSymbol": "ETHUSD",
-        "qty": 0,
-        "avgEntryPrice": 0,
-        "currentPrice": 1370.95,
-        "marketValue": 0,
-        "costBasis": 0,
-        "unrealizedPnl": 0,
-        "unrealizedPnlPct": 0,
-        "atr14": 106.88105911417857,
-        "calculatedStopPrice": null,
-        "activeStopOrderId": null,
-        "actionTaken": "placed_buy_limit_0.109742@1366.84"
+        "qty": 0.109577387,
+        "avgEntryPrice": 1366.84,
+        "currentPrice": 1368.665,
+        "marketValue": 150.011443,
+        "costBasis": 149.774756,
+        "unrealizedPnl": 0.236687,
+        "unrealizedPnlPct": 0.158,
+        "atr14": 107.42863054274999,
+        "calculatedStopPrice": 1452.9,
+        "activeStopOrderId": "340157cc-7674-408a-ba6f-764bb1979e95",
+        "actionTaken": "placed_stop_limit_1452.9"
       },
       {
         "symbol": "SOL/USD",
         "normalizedSymbol": "SOLUSD",
-        "qty": 0,
-        "avgEntryPrice": 0,
-        "currentPrice": 55.49665,
-        "marketValue": 0,
-        "costBasis": 0,
-        "unrealizedPnl": 0,
-        "unrealizedPnlPct": 0,
-        "atr14": 6.16931103117857,
-        "calculatedStopPrice": null,
-        "activeStopOrderId": null,
-        "actionTaken": "placed_buy_limit_1.8093@55.27"
+        "qty": 1.80658605,
+        "avgEntryPrice": 55.27,
+        "currentPrice": 55.172,
+        "marketValue": 99.08709,
+        "costBasis": 99.850011,
+        "unrealizedPnl": -0.762921,
+        "unrealizedPnlPct": -0.764,
+        "atr14": 6.191714602607141,
+        "calculatedStopPrice": 57,
+        "activeStopOrderId": "8ac0dd52-a906-40dc-866b-7db89b50a5d7",
+        "actionTaken": "placed_stop_limit_57"
       }
     ],
     "errors": []
