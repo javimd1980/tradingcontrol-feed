@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T16:51:53.529Z",
+  "updatedAt": "2026-12-05T01:32:58.888Z",
   "asOfDate": "2026-12-04",
   "connection": {
     "broker": "Alpaca Paper",
@@ -7,10 +7,10 @@
     "status": "connected"
   },
   "account": {
-    "equity": 101391.73,
+    "equity": 101230.02,
     "lastEquity": 100711.75663986,
     "cash": 10280.79,
-    "buyingPower": 111672.52,
+    "buyingPower": 111510.81,
     "initialEquity": 100000
   },
   "positions": [
@@ -18,40 +18,40 @@
       "symbol": "AAPL",
       "qty": 65.521258,
       "avgEntryPrice": 349.38,
-      "currentPrice": 347.65,
-      "marketValue": 22778.465344,
-      "unrealizedPl": -113.351776,
-      "unrealizedPlPct": -0.49500000000000005,
-      "stopPrice": 335.20931178637187
+      "currentPrice": 344.86,
+      "marketValue": 22595.661034,
+      "unrealizedPl": -296.156086,
+      "unrealizedPlPct": -1.294,
+      "stopPrice": 334.8607403578004
     },
     {
       "symbol": "COST",
       "qty": 20.373791,
       "avgEntryPrice": 1092.02055,
-      "currentPrice": 1109.41,
-      "marketValue": 22602.887473,
-      "unrealizedPl": 354.28902,
-      "unrealizedPlPct": 1.592,
+      "currentPrice": 1107.5497,
+      "marketValue": 22564.98611,
+      "unrealizedPl": 316.387657,
+      "unrealizedPlPct": 1.422,
       "stopPrice": 1055.168512381832
     },
     {
       "symbol": "PG",
       "qty": 132.69639,
       "avgEntryPrice": 168.2,
-      "currentPrice": 176.25,
-      "marketValue": 23387.738738,
-      "unrealizedPl": 1068.20594,
-      "unrealizedPlPct": 4.786,
-      "stopPrice": 168.0505442798872
+      "currentPrice": 176.88,
+      "marketValue": 23471.337463,
+      "unrealizedPl": 1151.804665,
+      "unrealizedPlPct": 5.1610000000000005,
+      "stopPrice": 168.6805442798872
     },
     {
       "symbol": "WMT",
       "qty": 175.726335,
       "avgEntryPrice": 126.67,
-      "currentPrice": 127.14,
-      "marketValue": 22341.846232,
-      "unrealizedPl": 82.591378,
-      "unrealizedPlPct": 0.371,
+      "currentPrice": 127,
+      "marketValue": 22317.244545,
+      "unrealizedPl": 57.989691,
+      "unrealizedPlPct": 0.261,
       "stopPrice": 121.18355612902342
     }
   ],
@@ -102,7 +102,7 @@
       "date": "2026-12-04",
       "symbol": "AAPL",
       "action": "Stop ATR activo",
-      "reason": "Stop calculado en 335.21"
+      "reason": "Stop calculado en 334.86"
     },
     {
       "date": "2026-12-04",
@@ -114,7 +114,7 @@
       "date": "2026-12-04",
       "symbol": "PG",
       "action": "Stop ATR activo",
-      "reason": "Stop calculado en 168.05"
+      "reason": "Stop calculado en 168.68"
     },
     {
       "date": "2026-12-04",
@@ -127,13 +127,13 @@
     "source": "Revolut (manual / sin API)",
     "currency": "EUR",
     "asOfDate": "2026-12-04",
-    "fxUsdToEur": 0.9224,
+    "fxUsdToEur": 0.9248,
     "summary": {
       "positionsCount": 4,
-      "costBasisTotal": 375.29,
-      "marketValueTotal": 454.81,
-      "unrealizedPnl": 79.52,
-      "unrealizedPnlPct": 21.19,
+      "costBasisTotal": 375.54,
+      "marketValueTotal": 464.22,
+      "unrealizedPnl": 88.68,
+      "unrealizedPnlPct": 23.61,
       "warningsCount": 1
     },
     "positions": [
@@ -144,16 +144,16 @@
         "entryDate": "2026-11-19",
         "qty": 2.71718943,
         "avgEntryPrice": 92.6067,
-        "lastPrice": 117.98,
+        "lastPrice": 121.04,
         "atr14": null,
         "initialStopPrice": 92.6067,
         "trailingStopPrice": 121.04,
         "activeStopPrice": 121.04,
         "stopStatus": "triggered",
         "costBasis": 229.34,
-        "marketValue": 295.6975,
-        "unrealizedPnl": 66.3594,
-        "unrealizedPnlPct": 28.94,
+        "marketValue": 304.1562,
+        "unrealizedPnl": 74.8181,
+        "unrealizedPnlPct": 32.62,
         "warning": "Velas insuficientes para ATR14; se muestra la posición sin stops ATR.",
         "purchases": [
           {
@@ -175,16 +175,16 @@
         "entryDate": "2026-01-21",
         "qty": 0.72337068,
         "avgEntryPrice": 75.162,
-        "lastPrice": 95.235,
-        "atr14": 1.8186,
-        "initialStopPrice": 71.5248,
-        "trailingStopPrice": 94.9334,
-        "activeStopPrice": 94.9334,
+        "lastPrice": 94.85,
+        "atr14": 1.8677,
+        "initialStopPrice": 71.4265,
+        "trailingStopPrice": 94.8106,
+        "activeStopPrice": 94.8106,
         "stopStatus": "active",
-        "costBasis": 50.15,
-        "marketValue": 63.5443,
-        "unrealizedPnl": 13.3935,
-        "unrealizedPnlPct": 26.71,
+        "costBasis": 50.28,
+        "marketValue": 63.4521,
+        "unrealizedPnl": 13.1707,
+        "unrealizedPnlPct": 26.19,
         "warning": null,
         "purchases": [
           {
@@ -206,16 +206,16 @@
         "entryDate": "2026-01-21",
         "qty": 0.51611516,
         "avgEntryPrice": 96.1801,
-        "lastPrice": 120.27,
-        "atr14": 2.7255,
-        "initialStopPrice": 90.7291,
-        "trailingStopPrice": 114.1862,
-        "activeStopPrice": 114.1862,
+        "lastPrice": 121,
+        "atr14": 2.7775,
+        "initialStopPrice": 90.6252,
+        "trailingStopPrice": 114.0563,
+        "activeStopPrice": 114.0563,
         "stopStatus": "active",
-        "costBasis": 45.79,
-        "marketValue": 57.2563,
-        "unrealizedPnl": 11.4683,
-        "unrealizedPnlPct": 25.05,
+        "costBasis": 45.91,
+        "marketValue": 57.7537,
+        "unrealizedPnl": 11.8466,
+        "unrealizedPnlPct": 25.81,
         "warning": null,
         "purchases": [
           {
@@ -242,16 +242,16 @@
         "entryDate": "2026-01-26",
         "qty": 0.011,
         "avgEntryPrice": 4955.54,
-        "lastPrice": 3775.7,
-        "atr14": 115.1067,
-        "initialStopPrice": 4725.3265,
-        "trailingStopPrice": 4667.7732,
-        "activeStopPrice": 4725.3265,
+        "lastPrice": 3820.1001,
+        "atr14": 117.7567,
+        "initialStopPrice": 4720.0265,
+        "trailingStopPrice": 4661.1482,
+        "activeStopPrice": 4720.0265,
         "stopStatus": "triggered",
         "costBasis": 50.01,
-        "marketValue": 38.3098,
-        "unrealizedPnl": -11.7002,
-        "unrealizedPnlPct": -23.4,
+        "marketValue": 38.8611,
+        "unrealizedPnl": -11.1489,
+        "unrealizedPnlPct": -22.29,
         "warning": null,
         "purchases": [
           {
@@ -285,7 +285,7 @@
         "marketValueEur": 0,
         "unrealizedPnlEur": -69.31,
         "unrealizedPnlPct": -100,
-        "fxUsdToEur": 0.9224
+        "fxUsdToEur": 0.9248
       },
       {
         "date": "2026-01-26",
@@ -293,7 +293,7 @@
         "marketValueEur": 0,
         "unrealizedPnlEur": -99.32,
         "unrealizedPnlPct": -100,
-        "fxUsdToEur": 0.9224
+        "fxUsdToEur": 0.9248
       },
       {
         "date": "2026-02-04",
@@ -301,7 +301,7 @@
         "marketValueEur": 0,
         "unrealizedPnlEur": -109.32,
         "unrealizedPnlPct": -100,
-        "fxUsdToEur": 0.9224
+        "fxUsdToEur": 0.9248
       },
       {
         "date": "2026-05-27",
@@ -309,7 +309,7 @@
         "marketValueEur": 0,
         "unrealizedPnlEur": -119.32,
         "unrealizedPnlPct": -100,
-        "fxUsdToEur": 0.9224
+        "fxUsdToEur": 0.9248
       },
       {
         "date": "2026-05-28",
@@ -317,7 +317,7 @@
         "marketValueEur": 0,
         "unrealizedPnlEur": -154.02,
         "unrealizedPnlPct": -100,
-        "fxUsdToEur": 0.9224
+        "fxUsdToEur": 0.9248
       },
       {
         "date": "2026-06-08",
@@ -1322,11 +1322,19 @@
       {
         "date": "2026-12-04",
         "costBasisEur": 405.65,
-        "marketValueEur": 454.81,
-        "unrealizedPnlEur": 49.16,
-        "unrealizedPnlPct": 12.12,
-        "fxUsdToEur": 0.9224
+        "marketValueEur": 464.22,
+        "unrealizedPnlEur": 58.57,
+        "unrealizedPnlPct": 14.44,
+        "fxUsdToEur": 0.9248
       }
+    ]
+  },
+  "cryptoSimulation": {
+    "enabled": false,
+    "updatedAt": "2026-12-05T01:32:58.888Z",
+    "positions": [],
+    "errors": [
+      "No existe config/crypto-portfolio.json"
     ]
   }
 }
