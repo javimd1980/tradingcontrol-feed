@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T01:32:58.888Z",
+  "updatedAt": "2026-12-05T01:39:58.403Z",
   "asOfDate": "2026-12-04",
   "connection": {
     "broker": "Alpaca Paper",
@@ -1331,10 +1331,8 @@
   },
   "cryptoSimulation": {
     "enabled": false,
-    "updatedAt": "2026-12-05T01:32:58.888Z",
+    "updatedAt": "2026-12-05T01:39:58.403Z",
     "positions": [],
-    "errors": [
-      "No existe config/crypto-portfolio.json"
-    ]
+    "errors": []
   }
 }
