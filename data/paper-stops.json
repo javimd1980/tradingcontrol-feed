@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T01:39:58.403Z",
+  "updatedAt": "2026-12-05T01:49:48.008Z",
   "asOfDate": "2026-12-04",
   "connection": {
     "broker": "Alpaca Paper",
@@ -1330,9 +1330,55 @@
     ]
   },
   "cryptoSimulation": {
-    "enabled": false,
-    "updatedAt": "2026-12-05T01:39:58.403Z",
-    "positions": [],
+    "enabled": true,
+    "updatedAt": "2026-12-05T01:49:48.008Z",
+    "positions": [
+      {
+        "symbol": "BTC/USD",
+        "normalizedSymbol": "BTCUSD",
+        "qty": 0,
+        "avgEntryPrice": 0,
+        "currentPrice": 43801.49,
+        "marketValue": 0,
+        "costBasis": 0,
+        "unrealizedPnl": 0,
+        "unrealizedPnlPct": 0,
+        "atr14": 3716.179624560215,
+        "calculatedStopPrice": null,
+        "activeStopOrderId": null,
+        "actionTaken": "placed_buy_limit_0.005719@43713.89"
+      },
+      {
+        "symbol": "ETH/USD",
+        "normalizedSymbol": "ETHUSD",
+        "qty": 0,
+        "avgEntryPrice": 0,
+        "currentPrice": 1370.95,
+        "marketValue": 0,
+        "costBasis": 0,
+        "unrealizedPnl": 0,
+        "unrealizedPnlPct": 0,
+        "atr14": 106.88105911417857,
+        "calculatedStopPrice": null,
+        "activeStopOrderId": null,
+        "actionTaken": "placed_buy_limit_0.109742@1366.84"
+      },
+      {
+        "symbol": "SOL/USD",
+        "normalizedSymbol": "SOLUSD",
+        "qty": 0,
+        "avgEntryPrice": 0,
+        "currentPrice": 55.49665,
+        "marketValue": 0,
+        "costBasis": 0,
+        "unrealizedPnl": 0,
+        "unrealizedPnlPct": 0,
+        "atr14": 6.16931103117857,
+        "calculatedStopPrice": null,
+        "activeStopOrderId": null,
+        "actionTaken": "placed_buy_limit_1.8093@55.27"
+      }
+    ],
     "errors": []
   }
 }
